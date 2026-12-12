@@ -31,7 +31,7 @@ wikibase:Dump a schema:Dataset,
 		owl:Ontology ;
 	cc:license <http://creativecommons.org/publicdomain/zero/1.0/> ;
 	schema:softwareVersion "1.0.0" ;
-	schema:dateModified "2026-12-05T01:30:03Z"^^xsd:dateTime ;
+	schema:dateModified "2026-12-12T01:30:02Z"^^xsd:dateTime ;
 	owl:imports <http://wikiba.se/ontology-1.0.owl> .
 
 data:P2 a schema:Dataset ;
@@ -270736,8 +270736,8 @@ wd:Q2100 rdfs:label "Tigerclaw's Fury, Chapter 10"@en ;
 
 data:Q2101 a schema:Dataset ;
 	schema:about wd:Q2101 ;
-	schema:version "81436"^^xsd:integer ;
-	schema:dateModified "2021-09-06T12:06:46Z"^^xsd:dateTime ;
+	schema:version "143864"^^xsd:integer ;
+	schema:dateModified "2026-12-06T11:37:58Z"^^xsd:dateTime ;
 	wikibase:statements "2"^^xsd:integer ;
 	wikibase:sitelinks "1"^^xsd:integer ;
 	wikibase:identifiers "0"^^xsd:integer .
@@ -270770,9 +270770,9 @@ wds:Q2101-B553D739-2C8A-4FE7-9BDB-E515FCF4B4EF a wikibase:Statement,
 wd:Q2101 rdfs:label "Leafpool's Wish, Chapter 1"@en ;
 	skos:prefLabel "Leafpool's Wish, Chapter 1"@en ;
 	schema:name "Leafpool's Wish, Chapter 1"@en ;
-	rdfs:label "《叶池的希望》第一章"@zh-cn ;
-	skos:prefLabel "《叶池的希望》第一章"@zh-cn ;
-	schema:name "《叶池的希望》第一章"@zh-cn ;
+	rdfs:label "《叶池的祈愿》第一章"@zh-cn ;
+	skos:prefLabel "《叶池的祈愿》第一章"@zh-cn ;
+	schema:name "《叶池的祈愿》第一章"@zh-cn ;
 	rdfs:label "《葉池的願望》第一章"@zh-tw ;
 	skos:prefLabel "《葉池的願望》第一章"@zh-tw ;
 	schema:name "《葉池的願望》第一章"@zh-tw ;
@@ -270780,14 +270780,13 @@ wd:Q2101 rdfs:label "Leafpool's Wish, Chapter 1"@en ;
 		"《叶池的祈愿》的第一章"@zh-cn,
 		"《葉池的願望》的第一章"@zh-tw ;
 	skos:altLabel "LW-1"@en,
-		"叶池的希望 1"@zh-cn,
 		"叶池的祈愿 1"@zh-cn,
 		"葉池的願望 1"@zh-tw .
 
 data:Q2102 a schema:Dataset ;
 	schema:about wd:Q2102 ;
-	schema:version "81438"^^xsd:integer ;
-	schema:dateModified "2021-09-06T12:06:53Z"^^xsd:dateTime ;
+	schema:version "143865"^^xsd:integer ;
+	schema:dateModified "2026-12-06T11:38:01Z"^^xsd:dateTime ;
 	wikibase:statements "2"^^xsd:integer ;
 	wikibase:sitelinks "1"^^xsd:integer ;
 	wikibase:identifiers "0"^^xsd:integer .
@@ -270821,9 +270820,9 @@ wds:Q2102-DAEEAFE8-92BC-4B4C-B459-03003D9C088F a wikibase:Statement,
 wd:Q2102 rdfs:label "Leafpool's Wish, Chapter 2"@en ;
 	skos:prefLabel "Leafpool's Wish, Chapter 2"@en ;
 	schema:name "Leafpool's Wish, Chapter 2"@en ;
-	rdfs:label "《叶池的希望》第二章"@zh-cn ;
-	skos:prefLabel "《叶池的希望》第二章"@zh-cn ;
-	schema:name "《叶池的希望》第二章"@zh-cn ;
+	rdfs:label "《叶池的祈愿》第二章"@zh-cn ;
+	skos:prefLabel "《叶池的祈愿》第二章"@zh-cn ;
+	schema:name "《叶池的祈愿》第二章"@zh-cn ;
 	rdfs:label "《葉池的願望》第二章"@zh-tw ;
 	skos:prefLabel "《葉池的願望》第二章"@zh-tw ;
 	schema:name "《葉池的願望》第二章"@zh-tw ;
@@ -270831,14 +270830,13 @@ wd:Q2102 rdfs:label "Leafpool's Wish, Chapter 2"@en ;
 		"《叶池的祈愿》的第二章"@zh-cn,
 		"《葉池的願望》的第二章"@zh-tw ;
 	skos:altLabel "LW-2"@en,
-		"叶池的希望 2"@zh-cn,
 		"叶池的祈愿 2"@zh-cn,
 		"葉池的願望 2"@zh-tw .
 
 data:Q2103 a schema:Dataset ;
 	schema:about wd:Q2103 ;
-	schema:version "81440"^^xsd:integer ;
-	schema:dateModified "2021-09-06T12:07:00Z"^^xsd:dateTime ;
+	schema:version "143866"^^xsd:integer ;
+	schema:dateModified "2026-12-06T11:38:04Z"^^xsd:dateTime ;
 	wikibase:statements "2"^^xsd:integer ;
 	wikibase:sitelinks "1"^^xsd:integer ;
 	wikibase:identifiers "0"^^xsd:integer .
@@ -270872,9 +270870,9 @@ wds:Q2103-7458B272-4C48-4B06-9904-75BF7BACA187 a wikibase:Statement,
 wd:Q2103 rdfs:label "Leafpool's Wish, Chapter 3"@en ;
 	skos:prefLabel "Leafpool's Wish, Chapter 3"@en ;
 	schema:name "Leafpool's Wish, Chapter 3"@en ;
-	rdfs:label "《叶池的希望》第三章"@zh-cn ;
-	skos:prefLabel "《叶池的希望》第三章"@zh-cn ;
-	schema:name "《叶池的希望》第三章"@zh-cn ;
+	rdfs:label "《叶池的祈愿》第三章"@zh-cn ;
+	skos:prefLabel "《叶池的祈愿》第三章"@zh-cn ;
+	schema:name "《叶池的祈愿》第三章"@zh-cn ;
 	rdfs:label "《葉池的願望》第三章"@zh-tw ;
 	skos:prefLabel "《葉池的願望》第三章"@zh-tw ;
 	schema:name "《葉池的願望》第三章"@zh-tw ;
@@ -270882,14 +270880,13 @@ wd:Q2103 rdfs:label "Leafpool's Wish, Chapter 3"@en ;
 		"《叶池的祈愿》的第三章"@zh-cn,
 		"《葉池的願望》的第三章"@zh-tw ;
 	skos:altLabel "LW-3"@en,
-		"叶池的希望 3"@zh-cn,
 		"叶池的祈愿 3"@zh-cn,
 		"葉池的願望 3"@zh-tw .
 
 data:Q2104 a schema:Dataset ;
 	schema:about wd:Q2104 ;
-	schema:version "81442"^^xsd:integer ;
-	schema:dateModified "2021-09-06T12:07:08Z"^^xsd:dateTime ;
+	schema:version "143867"^^xsd:integer ;
+	schema:dateModified "2026-12-06T11:38:07Z"^^xsd:dateTime ;
 	wikibase:statements "2"^^xsd:integer ;
 	wikibase:sitelinks "1"^^xsd:integer ;
 	wikibase:identifiers "0"^^xsd:integer .
@@ -270923,9 +270920,9 @@ wds:Q2104-64CE5714-4CBE-4D4E-861F-6CCE07F9CFE9 a wikibase:Statement,
 wd:Q2104 rdfs:label "Leafpool's Wish, Chapter 4"@en ;
 	skos:prefLabel "Leafpool's Wish, Chapter 4"@en ;
 	schema:name "Leafpool's Wish, Chapter 4"@en ;
-	rdfs:label "《叶池的希望》第四章"@zh-cn ;
-	skos:prefLabel "《叶池的希望》第四章"@zh-cn ;
-	schema:name "《叶池的希望》第四章"@zh-cn ;
+	rdfs:label "《叶池的祈愿》第四章"@zh-cn ;
+	skos:prefLabel "《叶池的祈愿》第四章"@zh-cn ;
+	schema:name "《叶池的祈愿》第四章"@zh-cn ;
 	rdfs:label "《葉池的願望》第四章"@zh-tw ;
 	skos:prefLabel "《葉池的願望》第四章"@zh-tw ;
 	schema:name "《葉池的願望》第四章"@zh-tw ;
@@ -270933,14 +270930,13 @@ wd:Q2104 rdfs:label "Leafpool's Wish, Chapter 4"@en ;
 		"《叶池的祈愿》的第四章"@zh-cn,
 		"《葉池的願望》的第四章"@zh-tw ;
 	skos:altLabel "LW-4"@en,
-		"叶池的希望 4"@zh-cn,
 		"叶池的祈愿 4"@zh-cn,
 		"葉池的願望 4"@zh-tw .
 
 data:Q2105 a schema:Dataset ;
 	schema:about wd:Q2105 ;
-	schema:version "81444"^^xsd:integer ;
-	schema:dateModified "2021-09-06T12:07:15Z"^^xsd:dateTime ;
+	schema:version "143868"^^xsd:integer ;
+	schema:dateModified "2026-12-06T11:38:10Z"^^xsd:dateTime ;
 	wikibase:statements "2"^^xsd:integer ;
 	wikibase:sitelinks "1"^^xsd:integer ;
 	wikibase:identifiers "0"^^xsd:integer .
@@ -270974,9 +270970,9 @@ wds:Q2105-A11EB26E-5F9C-43A2-B2C5-0E3E3B92158B a wikibase:Statement,
 wd:Q2105 rdfs:label "Leafpool's Wish, Chapter 5"@en ;
 	skos:prefLabel "Leafpool's Wish, Chapter 5"@en ;
 	schema:name "Leafpool's Wish, Chapter 5"@en ;
-	rdfs:label "《叶池的希望》第五章"@zh-cn ;
-	skos:prefLabel "《叶池的希望》第五章"@zh-cn ;
-	schema:name "《叶池的希望》第五章"@zh-cn ;
+	rdfs:label "《叶池的祈愿》第五章"@zh-cn ;
+	skos:prefLabel "《叶池的祈愿》第五章"@zh-cn ;
+	schema:name "《叶池的祈愿》第五章"@zh-cn ;
 	rdfs:label "《葉池的願望》第五章"@zh-tw ;
 	skos:prefLabel "《葉池的願望》第五章"@zh-tw ;
 	schema:name "《葉池的願望》第五章"@zh-tw ;
@@ -270984,14 +270980,13 @@ wd:Q2105 rdfs:label "Leafpool's Wish, Chapter 5"@en ;
 		"《叶池的祈愿》的第五章"@zh-cn,
 		"《葉池的願望》的第五章"@zh-tw ;
 	skos:altLabel "LW-5"@en,
-		"叶池的希望 5"@zh-cn,
 		"叶池的祈愿 5"@zh-cn,
 		"葉池的願望 5"@zh-tw .
 
 data:Q2106 a schema:Dataset ;
 	schema:about wd:Q2106 ;
-	schema:version "81446"^^xsd:integer ;
-	schema:dateModified "2021-09-06T12:07:21Z"^^xsd:dateTime ;
+	schema:version "143871"^^xsd:integer ;
+	schema:dateModified "2026-12-06T11:38:20Z"^^xsd:dateTime ;
 	wikibase:statements "2"^^xsd:integer ;
 	wikibase:sitelinks "1"^^xsd:integer ;
 	wikibase:identifiers "0"^^xsd:integer .
@@ -271025,9 +271020,9 @@ wds:Q2106-B173F29D-6A81-43C1-ACF5-6407FE2DD79B a wikibase:Statement,
 wd:Q2106 rdfs:label "Leafpool's Wish, Chapter 6"@en ;
 	skos:prefLabel "Leafpool's Wish, Chapter 6"@en ;
 	schema:name "Leafpool's Wish, Chapter 6"@en ;
-	rdfs:label "《叶池的希望》第六章"@zh-cn ;
-	skos:prefLabel "《叶池的希望》第六章"@zh-cn ;
-	schema:name "《叶池的希望》第六章"@zh-cn ;
+	rdfs:label "《叶池的祈愿》第六章"@zh-cn ;
+	skos:prefLabel "《叶池的祈愿》第六章"@zh-cn ;
+	schema:name "《叶池的祈愿》第六章"@zh-cn ;
 	rdfs:label "《葉池的願望》第六章"@zh-tw ;
 	skos:prefLabel "《葉池的願望》第六章"@zh-tw ;
 	schema:name "《葉池的願望》第六章"@zh-tw ;
@@ -271035,14 +271030,13 @@ wd:Q2106 rdfs:label "Leafpool's Wish, Chapter 6"@en ;
 		"《叶池的祈愿》的第六章"@zh-cn,
 		"《葉池的願望》的第六章"@zh-tw ;
 	skos:altLabel "LW-6"@en,
-		"叶池的希望 6"@zh-cn,
 		"叶池的祈愿 6"@zh-cn,
 		"葉池的願望 6"@zh-tw .
 
 data:Q2107 a schema:Dataset ;
 	schema:about wd:Q2107 ;
-	schema:version "81448"^^xsd:integer ;
-	schema:dateModified "2021-09-06T12:07:28Z"^^xsd:dateTime ;
+	schema:version "143863"^^xsd:integer ;
+	schema:dateModified "2026-12-06T11:37:55Z"^^xsd:dateTime ;
 	wikibase:statements "2"^^xsd:integer ;
 	wikibase:sitelinks "1"^^xsd:integer ;
 	wikibase:identifiers "0"^^xsd:integer .
@@ -271076,9 +271070,9 @@ wds:Q2107-4312CD9D-66A0-4082-8DC5-D024008EF9C0 a wikibase:Statement,
 wd:Q2107 rdfs:label "Leafpool's Wish, Chapter 7"@en ;
 	skos:prefLabel "Leafpool's Wish, Chapter 7"@en ;
 	schema:name "Leafpool's Wish, Chapter 7"@en ;
-	rdfs:label "《叶池的希望》第七章"@zh-cn ;
-	skos:prefLabel "《叶池的希望》第七章"@zh-cn ;
-	schema:name "《叶池的希望》第七章"@zh-cn ;
+	rdfs:label "《叶池的祈愿》第七章"@zh-cn ;
+	skos:prefLabel "《叶池的祈愿》第七章"@zh-cn ;
+	schema:name "《叶池的祈愿》第七章"@zh-cn ;
 	rdfs:label "《葉池的願望》第七章"@zh-tw ;
 	skos:prefLabel "《葉池的願望》第七章"@zh-tw ;
 	schema:name "《葉池的願望》第七章"@zh-tw ;
@@ -271086,14 +271080,13 @@ wd:Q2107 rdfs:label "Leafpool's Wish, Chapter 7"@en ;
 		"《叶池的祈愿》的第七章"@zh-cn,
 		"《葉池的願望》的第七章"@zh-tw ;
 	skos:altLabel "LW-7"@en,
-		"叶池的希望 7"@zh-cn,
 		"叶池的祈愿 7"@zh-cn,
 		"葉池的願望 7"@zh-tw .
 
 data:Q2108 a schema:Dataset ;
 	schema:about wd:Q2108 ;
-	schema:version "81450"^^xsd:integer ;
-	schema:dateModified "2021-09-06T12:07:35Z"^^xsd:dateTime ;
+	schema:version "143872"^^xsd:integer ;
+	schema:dateModified "2026-12-06T11:38:23Z"^^xsd:dateTime ;
 	wikibase:statements "2"^^xsd:integer ;
 	wikibase:sitelinks "1"^^xsd:integer ;
 	wikibase:identifiers "0"^^xsd:integer .
@@ -271127,9 +271120,9 @@ wds:Q2108-4AF52B66-D6B8-4E81-A3F0-F70C35F56009 a wikibase:Statement,
 wd:Q2108 rdfs:label "Leafpool's Wish, Chapter 8"@en ;
 	skos:prefLabel "Leafpool's Wish, Chapter 8"@en ;
 	schema:name "Leafpool's Wish, Chapter 8"@en ;
-	rdfs:label "《叶池的希望》第八章"@zh-cn ;
-	skos:prefLabel "《叶池的希望》第八章"@zh-cn ;
-	schema:name "《叶池的希望》第八章"@zh-cn ;
+	rdfs:label "《叶池的祈愿》第八章"@zh-cn ;
+	skos:prefLabel "《叶池的祈愿》第八章"@zh-cn ;
+	schema:name "《叶池的祈愿》第八章"@zh-cn ;
 	rdfs:label "《葉池的願望》第八章"@zh-tw ;
 	skos:prefLabel "《葉池的願望》第八章"@zh-tw ;
 	schema:name "《葉池的願望》第八章"@zh-tw ;
@@ -271137,14 +271130,13 @@ wd:Q2108 rdfs:label "Leafpool's Wish, Chapter 8"@en ;
 		"《叶池的祈愿》的第八章"@zh-cn,
 		"《葉池的願望》的第八章"@zh-tw ;
 	skos:altLabel "LW-8"@en,
-		"叶池的希望 8"@zh-cn,
 		"叶池的祈愿 8"@zh-cn,
 		"葉池的願望 8"@zh-tw .
 
 data:Q2109 a schema:Dataset ;
 	schema:about wd:Q2109 ;
-	schema:version "81452"^^xsd:integer ;
-	schema:dateModified "2021-09-06T12:07:41Z"^^xsd:dateTime ;
+	schema:version "143862"^^xsd:integer ;
+	schema:dateModified "2026-12-06T11:37:52Z"^^xsd:dateTime ;
 	wikibase:statements "2"^^xsd:integer ;
 	wikibase:sitelinks "1"^^xsd:integer ;
 	wikibase:identifiers "0"^^xsd:integer .
@@ -271178,9 +271170,9 @@ wds:Q2109-ABB89901-3B33-4067-BC7C-E9FC753E6D81 a wikibase:Statement,
 wd:Q2109 rdfs:label "Leafpool's Wish, Chapter 9"@en ;
 	skos:prefLabel "Leafpool's Wish, Chapter 9"@en ;
 	schema:name "Leafpool's Wish, Chapter 9"@en ;
-	rdfs:label "《叶池的希望》第九章"@zh-cn ;
-	skos:prefLabel "《叶池的希望》第九章"@zh-cn ;
-	schema:name "《叶池的希望》第九章"@zh-cn ;
+	rdfs:label "《叶池的祈愿》第九章"@zh-cn ;
+	skos:prefLabel "《叶池的祈愿》第九章"@zh-cn ;
+	schema:name "《叶池的祈愿》第九章"@zh-cn ;
 	rdfs:label "《葉池的願望》第九章"@zh-tw ;
 	skos:prefLabel "《葉池的願望》第九章"@zh-tw ;
 	schema:name "《葉池的願望》第九章"@zh-tw ;
@@ -271188,14 +271180,13 @@ wd:Q2109 rdfs:label "Leafpool's Wish, Chapter 9"@en ;
 		"《叶池的祈愿》的第九章"@zh-cn,
 		"《葉池的願望》的第九章"@zh-tw ;
 	skos:altLabel "LW-9"@en,
-		"叶池的希望 9"@zh-cn,
 		"叶池的祈愿 9"@zh-cn,
 		"葉池的願望 9"@zh-tw .
 
 data:Q2110 a schema:Dataset ;
 	schema:about wd:Q2110 ;
-	schema:version "81454"^^xsd:integer ;
-	schema:dateModified "2021-09-06T12:07:48Z"^^xsd:dateTime ;
+	schema:version "143870"^^xsd:integer ;
+	schema:dateModified "2026-12-06T11:38:16Z"^^xsd:dateTime ;
 	wikibase:statements "2"^^xsd:integer ;
 	wikibase:sitelinks "1"^^xsd:integer ;
 	wikibase:identifiers "0"^^xsd:integer .
@@ -271229,9 +271220,9 @@ wds:Q2110-CDC0BC73-57E9-4C0D-87A0-CE548E6FD8BE a wikibase:Statement,
 wd:Q2110 rdfs:label "Leafpool's Wish, Chapter 10"@en ;
 	skos:prefLabel "Leafpool's Wish, Chapter 10"@en ;
 	schema:name "Leafpool's Wish, Chapter 10"@en ;
-	rdfs:label "《叶池的希望》第十章"@zh-cn ;
-	skos:prefLabel "《叶池的希望》第十章"@zh-cn ;
-	schema:name "《叶池的希望》第十章"@zh-cn ;
+	rdfs:label "《叶池的祈愿》第十章"@zh-cn ;
+	skos:prefLabel "《叶池的祈愿》第十章"@zh-cn ;
+	schema:name "《叶池的祈愿》第十章"@zh-cn ;
 	rdfs:label "《葉池的願望》第十章"@zh-tw ;
 	skos:prefLabel "《葉池的願望》第十章"@zh-tw ;
 	schema:name "《葉池的願望》第十章"@zh-tw ;
@@ -271239,14 +271230,13 @@ wd:Q2110 rdfs:label "Leafpool's Wish, Chapter 10"@en ;
 		"《叶池的祈愿》的第十章"@zh-cn,
 		"《葉池的願望》的第十章"@zh-tw ;
 	skos:altLabel "LW-10"@en,
-		"叶池的希望 10"@zh-cn,
 		"叶池的祈愿 10"@zh-cn,
 		"葉池的願望 10"@zh-tw .
 
 data:Q2111 a schema:Dataset ;
 	schema:about wd:Q2111 ;
-	schema:version "81456"^^xsd:integer ;
-	schema:dateModified "2021-09-06T12:07:54Z"^^xsd:dateTime ;
+	schema:version "143869"^^xsd:integer ;
+	schema:dateModified "2026-12-06T11:38:13Z"^^xsd:dateTime ;
 	wikibase:statements "2"^^xsd:integer ;
 	wikibase:sitelinks "1"^^xsd:integer ;
 	wikibase:identifiers "0"^^xsd:integer .
@@ -271280,9 +271270,9 @@ wds:Q2111-89836D4E-DAC1-4B70-8BF6-E5B947FCE83A a wikibase:Statement,
 wd:Q2111 rdfs:label "Leafpool's Wish, Chapter 11"@en ;
 	skos:prefLabel "Leafpool's Wish, Chapter 11"@en ;
 	schema:name "Leafpool's Wish, Chapter 11"@en ;
-	rdfs:label "《叶池的希望》第十一章"@zh-cn ;
-	skos:prefLabel "《叶池的希望》第十一章"@zh-cn ;
-	schema:name "《叶池的希望》第十一章"@zh-cn ;
+	rdfs:label "《叶池的祈愿》第十一章"@zh-cn ;
+	skos:prefLabel "《叶池的祈愿》第十一章"@zh-cn ;
+	schema:name "《叶池的祈愿》第十一章"@zh-cn ;
 	rdfs:label "《葉池的願望》第十一章"@zh-tw ;
 	skos:prefLabel "《葉池的願望》第十一章"@zh-tw ;
 	schema:name "《葉池的願望》第十一章"@zh-tw ;
@@ -271290,7 +271280,6 @@ wd:Q2111 rdfs:label "Leafpool's Wish, Chapter 11"@en ;
 		"《叶池的祈愿》的第十一章"@zh-cn,
 		"《葉池的願望》的第十一章"@zh-tw ;
 	skos:altLabel "LW-11"@en,
-		"叶池的希望 11"@zh-cn,
 		"叶池的祈愿 11"@zh-cn,
 		"葉池的願望 11"@zh-tw .
 
@@ -271795,8 +271784,8 @@ wd:Q2121 rdfs:label "Dovewing's Silence, Chapter 10"@en ;
 
 data:Q2122 a schema:Dataset ;
 	schema:about wd:Q2122 ;
-	schema:version "81461"^^xsd:integer ;
-	schema:dateModified "2021-09-06T13:57:32Z"^^xsd:dateTime ;
+	schema:version "143876"^^xsd:integer ;
+	schema:dateModified "2026-12-06T11:40:21Z"^^xsd:dateTime ;
 	wikibase:statements "2"^^xsd:integer ;
 	wikibase:sitelinks "1"^^xsd:integer ;
 	wikibase:identifiers "0"^^xsd:integer .
@@ -271829,9 +271818,9 @@ wds:Q2122-DC32A38F-1DD2-434E-B7E2-9B9B8170092D a wikibase:Statement,
 wd:Q2122 rdfs:label "Mapleshade's Vengeance, Chapter 1"@en ;
 	skos:prefLabel "Mapleshade's Vengeance, Chapter 1"@en ;
 	schema:name "Mapleshade's Vengeance, Chapter 1"@en ;
-	rdfs:label "《枫荫的复仇》第一章"@zh-cn ;
-	skos:prefLabel "《枫荫的复仇》第一章"@zh-cn ;
-	schema:name "《枫荫的复仇》第一章"@zh-cn ;
+	rdfs:label "《枫荫的报复》第一章"@zh-cn ;
+	skos:prefLabel "《枫荫的报复》第一章"@zh-cn ;
+	schema:name "《枫荫的报复》第一章"@zh-cn ;
 	rdfs:label "《楓影的復仇》第一章"@zh-tw ;
 	skos:prefLabel "《楓影的復仇》第一章"@zh-tw ;
 	schema:name "《楓影的復仇》第一章"@zh-tw ;
@@ -271839,14 +271828,13 @@ wd:Q2122 rdfs:label "Mapleshade's Vengeance, Chapter 1"@en ;
 		"《枫荫的报复》的第一章"@zh-cn,
 		"《楓影的復仇》的第一章"@zh-tw ;
 	skos:altLabel "MV-1"@en,
-		"枫荫的复仇 1"@zh-cn,
 		"枫荫的报复 1"@zh-cn,
 		"楓影的復仇 1"@zh-tw .
 
 data:Q2123 a schema:Dataset ;
 	schema:about wd:Q2123 ;
-	schema:version "81463"^^xsd:integer ;
-	schema:dateModified "2021-09-06T13:57:39Z"^^xsd:dateTime ;
+	schema:version "143877"^^xsd:integer ;
+	schema:dateModified "2026-12-06T11:40:27Z"^^xsd:dateTime ;
 	wikibase:statements "2"^^xsd:integer ;
 	wikibase:sitelinks "1"^^xsd:integer ;
 	wikibase:identifiers "0"^^xsd:integer .
@@ -271880,9 +271868,9 @@ wds:Q2123-B8175A04-FB67-4E14-B091-BFD35AE8D12E a wikibase:Statement,
 wd:Q2123 rdfs:label "Mapleshade's Vengeance, Chapter 2"@en ;
 	skos:prefLabel "Mapleshade's Vengeance, Chapter 2"@en ;
 	schema:name "Mapleshade's Vengeance, Chapter 2"@en ;
-	rdfs:label "《枫荫的复仇》第二章"@zh-cn ;
-	skos:prefLabel "《枫荫的复仇》第二章"@zh-cn ;
-	schema:name "《枫荫的复仇》第二章"@zh-cn ;
+	rdfs:label "《枫荫的报复》第二章"@zh-cn ;
+	skos:prefLabel "《枫荫的报复》第二章"@zh-cn ;
+	schema:name "《枫荫的报复》第二章"@zh-cn ;
 	rdfs:label "《楓影的復仇》第二章"@zh-tw ;
 	skos:prefLabel "《楓影的復仇》第二章"@zh-tw ;
 	schema:name "《楓影的復仇》第二章"@zh-tw ;
@@ -271890,14 +271878,13 @@ wd:Q2123 rdfs:label "Mapleshade's Vengeance, Chapter 2"@en ;
 		"《枫荫的报复》的第二章"@zh-cn,
 		"《楓影的復仇》的第二章"@zh-tw ;
 	skos:altLabel "MV-2"@en,
-		"枫荫的复仇 2"@zh-cn,
 		"枫荫的报复 2"@zh-cn,
 		"楓影的復仇 2"@zh-tw .
 
 data:Q2124 a schema:Dataset ;
 	schema:about wd:Q2124 ;
-	schema:version "81465"^^xsd:integer ;
-	schema:dateModified "2021-09-06T13:57:46Z"^^xsd:dateTime ;
+	schema:version "143880"^^xsd:integer ;
+	schema:dateModified "2026-12-06T11:40:36Z"^^xsd:dateTime ;
 	wikibase:statements "2"^^xsd:integer ;
 	wikibase:sitelinks "1"^^xsd:integer ;
 	wikibase:identifiers "0"^^xsd:integer .
@@ -271931,9 +271918,9 @@ wds:Q2124-52F35465-3483-4FB4-9B3C-B66ACD83E1C2 a wikibase:Statement,
 wd:Q2124 rdfs:label "Mapleshade's Vengeance, Chapter 3"@en ;
 	skos:prefLabel "Mapleshade's Vengeance, Chapter 3"@en ;
 	schema:name "Mapleshade's Vengeance, Chapter 3"@en ;
-	rdfs:label "《枫荫的复仇》第三章"@zh-cn ;
-	skos:prefLabel "《枫荫的复仇》第三章"@zh-cn ;
-	schema:name "《枫荫的复仇》第三章"@zh-cn ;
+	rdfs:label "《枫荫的报复》第三章"@zh-cn ;
+	skos:prefLabel "《枫荫的报复》第三章"@zh-cn ;
+	schema:name "《枫荫的报复》第三章"@zh-cn ;
 	rdfs:label "《楓影的復仇》第三章"@zh-tw ;
 	skos:prefLabel "《楓影的復仇》第三章"@zh-tw ;
 	schema:name "《楓影的復仇》第三章"@zh-tw ;
@@ -271941,14 +271928,13 @@ wd:Q2124 rdfs:label "Mapleshade's Vengeance, Chapter 3"@en ;
 		"《枫荫的报复》的第三章"@zh-cn,
 		"《楓影的復仇》的第三章"@zh-tw ;
 	skos:altLabel "MV-3"@en,
-		"枫荫的复仇 3"@zh-cn,
 		"枫荫的报复 3"@zh-cn,
 		"楓影的復仇 3"@zh-tw .
 
 data:Q2125 a schema:Dataset ;
 	schema:about wd:Q2125 ;
-	schema:version "81467"^^xsd:integer ;
-	schema:dateModified "2021-09-06T13:57:52Z"^^xsd:dateTime ;
+	schema:version "143881"^^xsd:integer ;
+	schema:dateModified "2026-12-06T11:40:40Z"^^xsd:dateTime ;
 	wikibase:statements "2"^^xsd:integer ;
 	wikibase:sitelinks "1"^^xsd:integer ;
 	wikibase:identifiers "0"^^xsd:integer .
@@ -271982,9 +271968,9 @@ wds:Q2125-2C457455-5A6C-4161-85EF-90F769A75015 a wikibase:Statement,
 wd:Q2125 rdfs:label "Mapleshade's Vengeance, Chapter 4"@en ;
 	skos:prefLabel "Mapleshade's Vengeance, Chapter 4"@en ;
 	schema:name "Mapleshade's Vengeance, Chapter 4"@en ;
-	rdfs:label "《枫荫的复仇》第四章"@zh-cn ;
-	skos:prefLabel "《枫荫的复仇》第四章"@zh-cn ;
-	schema:name "《枫荫的复仇》第四章"@zh-cn ;
+	rdfs:label "《枫荫的报复》第四章"@zh-cn ;
+	skos:prefLabel "《枫荫的报复》第四章"@zh-cn ;
+	schema:name "《枫荫的报复》第四章"@zh-cn ;
 	rdfs:label "《楓影的復仇》第四章"@zh-tw ;
 	skos:prefLabel "《楓影的復仇》第四章"@zh-tw ;
 	schema:name "《楓影的復仇》第四章"@zh-tw ;
@@ -271992,14 +271978,13 @@ wd:Q2125 rdfs:label "Mapleshade's Vengeance, Chapter 4"@en ;
 		"《枫荫的报复》的第四章"@zh-cn,
 		"《楓影的復仇》的第四章"@zh-tw ;
 	skos:altLabel "MV-4"@en,
-		"枫荫的复仇 4"@zh-cn,
 		"枫荫的报复 4"@zh-cn,
 		"楓影的復仇 4"@zh-tw .
 
 data:Q2126 a schema:Dataset ;
 	schema:about wd:Q2126 ;
-	schema:version "81469"^^xsd:integer ;
-	schema:dateModified "2021-09-06T13:58:00Z"^^xsd:dateTime ;
+	schema:version "143878"^^xsd:integer ;
+	schema:dateModified "2026-12-06T11:40:30Z"^^xsd:dateTime ;
 	wikibase:statements "2"^^xsd:integer ;
 	wikibase:sitelinks "1"^^xsd:integer ;
 	wikibase:identifiers "0"^^xsd:integer .
@@ -272033,9 +272018,9 @@ wds:Q2126-73845376-833A-44FF-8425-07C9FBFF7DD9 a wikibase:Statement,
 wd:Q2126 rdfs:label "Mapleshade's Vengeance, Chapter 5"@en ;
 	skos:prefLabel "Mapleshade's Vengeance, Chapter 5"@en ;
 	schema:name "Mapleshade's Vengeance, Chapter 5"@en ;
-	rdfs:label "《枫荫的复仇》第五章"@zh-cn ;
-	skos:prefLabel "《枫荫的复仇》第五章"@zh-cn ;
-	schema:name "《枫荫的复仇》第五章"@zh-cn ;
+	rdfs:label "《枫荫的报复》第五章"@zh-cn ;
+	skos:prefLabel "《枫荫的报复》第五章"@zh-cn ;
+	schema:name "《枫荫的报复》第五章"@zh-cn ;
 	rdfs:label "《楓影的復仇》第五章"@zh-tw ;
 	skos:prefLabel "《楓影的復仇》第五章"@zh-tw ;
 	schema:name "《楓影的復仇》第五章"@zh-tw ;
@@ -272043,14 +272028,13 @@ wd:Q2126 rdfs:label "Mapleshade's Vengeance, Chapter 5"@en ;
 		"《枫荫的报复》的第五章"@zh-cn,
 		"《楓影的復仇》的第五章"@zh-tw ;
 	skos:altLabel "MV-5"@en,
-		"枫荫的复仇 5"@zh-cn,
 		"枫荫的报复 5"@zh-cn,
 		"楓影的復仇 5"@zh-tw .
 
 data:Q2127 a schema:Dataset ;
 	schema:about wd:Q2127 ;
-	schema:version "81471"^^xsd:integer ;
-	schema:dateModified "2021-09-06T13:58:06Z"^^xsd:dateTime ;
+	schema:version "143879"^^xsd:integer ;
+	schema:dateModified "2026-12-06T11:40:33Z"^^xsd:dateTime ;
 	wikibase:statements "2"^^xsd:integer ;
 	wikibase:sitelinks "1"^^xsd:integer ;
 	wikibase:identifiers "0"^^xsd:integer .
@@ -272084,9 +272068,9 @@ wds:Q2127-8C2FE77F-B752-4484-ABB4-8B8C338CD17D a wikibase:Statement,
 wd:Q2127 rdfs:label "Mapleshade's Vengeance, Chapter 6"@en ;
 	skos:prefLabel "Mapleshade's Vengeance, Chapter 6"@en ;
 	schema:name "Mapleshade's Vengeance, Chapter 6"@en ;
-	rdfs:label "《枫荫的复仇》第六章"@zh-cn ;
-	skos:prefLabel "《枫荫的复仇》第六章"@zh-cn ;
-	schema:name "《枫荫的复仇》第六章"@zh-cn ;
+	rdfs:label "《枫荫的报复》第六章"@zh-cn ;
+	skos:prefLabel "《枫荫的报复》第六章"@zh-cn ;
+	schema:name "《枫荫的报复》第六章"@zh-cn ;
 	rdfs:label "《楓影的復仇》第六章"@zh-tw ;
 	skos:prefLabel "《楓影的復仇》第六章"@zh-tw ;
 	schema:name "《楓影的復仇》第六章"@zh-tw ;
@@ -272094,14 +272078,13 @@ wd:Q2127 rdfs:label "Mapleshade's Vengeance, Chapter 6"@en ;
 		"《枫荫的报复》的第六章"@zh-cn,
 		"《楓影的復仇》的第六章"@zh-tw ;
 	skos:altLabel "MV-6"@en,
-		"枫荫的复仇 6"@zh-cn,
 		"枫荫的报复 6"@zh-cn,
 		"楓影的復仇 6"@zh-tw .
 
 data:Q2128 a schema:Dataset ;
 	schema:about wd:Q2128 ;
-	schema:version "81473"^^xsd:integer ;
-	schema:dateModified "2021-09-06T13:58:13Z"^^xsd:dateTime ;
+	schema:version "143874"^^xsd:integer ;
+	schema:dateModified "2026-12-06T11:40:12Z"^^xsd:dateTime ;
 	wikibase:statements "2"^^xsd:integer ;
 	wikibase:sitelinks "1"^^xsd:integer ;
 	wikibase:identifiers "0"^^xsd:integer .
@@ -272135,9 +272118,9 @@ wds:Q2128-287E30D2-065B-4CBC-B466-6CBB481691A7 a wikibase:Statement,
 wd:Q2128 rdfs:label "Mapleshade's Vengeance, Chapter 7"@en ;
 	skos:prefLabel "Mapleshade's Vengeance, Chapter 7"@en ;
 	schema:name "Mapleshade's Vengeance, Chapter 7"@en ;
-	rdfs:label "《枫荫的复仇》第七章"@zh-cn ;
-	skos:prefLabel "《枫荫的复仇》第七章"@zh-cn ;
-	schema:name "《枫荫的复仇》第七章"@zh-cn ;
+	rdfs:label "《枫荫的报复》第七章"@zh-cn ;
+	skos:prefLabel "《枫荫的报复》第七章"@zh-cn ;
+	schema:name "《枫荫的报复》第七章"@zh-cn ;
 	rdfs:label "《楓影的復仇》第七章"@zh-tw ;
 	skos:prefLabel "《楓影的復仇》第七章"@zh-tw ;
 	schema:name "《楓影的復仇》第七章"@zh-tw ;
@@ -272145,14 +272128,13 @@ wd:Q2128 rdfs:label "Mapleshade's Vengeance, Chapter 7"@en ;
 		"《枫荫的报复》的第七章"@zh-cn,
 		"《楓影的復仇》的第七章"@zh-tw ;
 	skos:altLabel "MV-7"@en,
-		"枫荫的复仇 7"@zh-cn,
 		"枫荫的报复 7"@zh-cn,
 		"楓影的復仇 7"@zh-tw .
 
 data:Q2129 a schema:Dataset ;
 	schema:about wd:Q2129 ;
-	schema:version "81475"^^xsd:integer ;
-	schema:dateModified "2021-09-06T13:58:19Z"^^xsd:dateTime ;
+	schema:version "143875"^^xsd:integer ;
+	schema:dateModified "2026-12-06T11:40:18Z"^^xsd:dateTime ;
 	wikibase:statements "2"^^xsd:integer ;
 	wikibase:sitelinks "1"^^xsd:integer ;
 	wikibase:identifiers "0"^^xsd:integer .
@@ -272186,9 +272168,9 @@ wds:Q2129-6901620E-2E7B-43B7-ABD6-E02CF8A868A2 a wikibase:Statement,
 wd:Q2129 rdfs:label "Mapleshade's Vengeance, Chapter 8"@en ;
 	skos:prefLabel "Mapleshade's Vengeance, Chapter 8"@en ;
 	schema:name "Mapleshade's Vengeance, Chapter 8"@en ;
-	rdfs:label "《枫荫的复仇》第八章"@zh-cn ;
-	skos:prefLabel "《枫荫的复仇》第八章"@zh-cn ;
-	schema:name "《枫荫的复仇》第八章"@zh-cn ;
+	rdfs:label "《枫荫的报复》第八章"@zh-cn ;
+	skos:prefLabel "《枫荫的报复》第八章"@zh-cn ;
+	schema:name "《枫荫的报复》第八章"@zh-cn ;
 	rdfs:label "《楓影的復仇》第八章"@zh-tw ;
 	skos:prefLabel "《楓影的復仇》第八章"@zh-tw ;
 	schema:name "《楓影的復仇》第八章"@zh-tw ;
@@ -272196,14 +272178,13 @@ wd:Q2129 rdfs:label "Mapleshade's Vengeance, Chapter 8"@en ;
 		"《枫荫的报复》的第八章"@zh-cn,
 		"《楓影的復仇》的第八章"@zh-tw ;
 	skos:altLabel "MV-8"@en,
-		"枫荫的复仇 8"@zh-cn,
 		"枫荫的报复 8"@zh-cn,
 		"楓影的復仇 8"@zh-tw .
 
 data:Q2130 a schema:Dataset ;
 	schema:about wd:Q2130 ;
-	schema:version "81477"^^xsd:integer ;
-	schema:dateModified "2021-09-06T13:58:25Z"^^xsd:dateTime ;
+	schema:version "143873"^^xsd:integer ;
+	schema:dateModified "2026-12-06T11:40:09Z"^^xsd:dateTime ;
 	wikibase:statements "2"^^xsd:integer ;
 	wikibase:sitelinks "1"^^xsd:integer ;
 	wikibase:identifiers "0"^^xsd:integer .
@@ -272237,9 +272218,9 @@ wds:Q2130-6C7801FB-54F4-44FB-83BD-FA40289666B8 a wikibase:Statement,
 wd:Q2130 rdfs:label "Mapleshade's Vengeance, Chapter 9"@en ;
 	skos:prefLabel "Mapleshade's Vengeance, Chapter 9"@en ;
 	schema:name "Mapleshade's Vengeance, Chapter 9"@en ;
-	rdfs:label "《枫荫的复仇》第九章"@zh-cn ;
-	skos:prefLabel "《枫荫的复仇》第九章"@zh-cn ;
-	schema:name "《枫荫的复仇》第九章"@zh-cn ;
+	rdfs:label "《枫荫的报复》第九章"@zh-cn ;
+	skos:prefLabel "《枫荫的报复》第九章"@zh-cn ;
+	schema:name "《枫荫的报复》第九章"@zh-cn ;
 	rdfs:label "《楓影的復仇》第九章"@zh-tw ;
 	skos:prefLabel "《楓影的復仇》第九章"@zh-tw ;
 	schema:name "《楓影的復仇》第九章"@zh-tw ;
@@ -272247,7 +272228,6 @@ wd:Q2130 rdfs:label "Mapleshade's Vengeance, Chapter 9"@en ;
 		"《枫荫的报复》的第九章"@zh-cn,
 		"《楓影的復仇》的第九章"@zh-tw ;
 	skos:altLabel "MV-9"@en,
-		"枫荫的复仇 9"@zh-cn,
 		"枫荫的报复 9"@zh-cn,
 		"楓影的復仇 9"@zh-tw .
 
@@ -513285,8 +513265,8 @@ wd:Q3247 rdfs:label "鹌鹑羽"@zh-cn ;
 
 data:Q3248 a schema:Dataset ;
 	schema:about wd:Q3248 ;
-	schema:version "128612"^^xsd:integer ;
-	schema:dateModified "2024-09-01T09:39:15Z"^^xsd:dateTime ;
+	schema:version "143822"^^xsd:integer ;
+	schema:dateModified "2026-12-06T09:15:10Z"^^xsd:dateTime ;
 	wikibase:statements "8"^^xsd:integer ;
 	wikibase:sitelinks "8"^^xsd:integer ;
 	wikibase:identifiers "0"^^xsd:integer .
@@ -513346,7 +513326,7 @@ wd:Q3248 wdt:P3 wd:Q622 ;
 	wdt:P76 wd:Q628,
 		wd:Q634 ;
 	wdt:P84 "Weaselkit"@en ;
-	wdt:P96 wd:Q1386 ;
+	wdt:P96 wd:Q1385 ;
 	wdt:P78 _:6c036042cff17fb580cf88ec7f4a8b2b ;
 	wdt:P88 wd:Q4925 ;
 	p:P3 wds:Q3248-8D58C249-119E-4EBD-B88E-EA913381EB1F .
@@ -513362,7 +513342,7 @@ wds:Q3248-803f6b96-4e2a-4223-a510-08884e08c9d5 a wikibase:Statement,
 		wikibase:BestRank ;
 	wikibase:rank wikibase:NormalRank ;
 	ps:P89 wd:Q3122 ;
-	pq:P92 wd:Q1386 .
+	pq:P92 wd:Q1385 .
 
 wd:Q3248 p:P76 wds:Q3248-5b4dc2f9-dece-4c7e-9b28-5b4bf5ce1b8f .
 
@@ -513370,8 +513350,8 @@ wds:Q3248-5b4dc2f9-dece-4c7e-9b28-5b4bf5ce1b8f a wikibase:Statement,
 		wikibase:BestRank ;
 	wikibase:rank wikibase:NormalRank ;
 	ps:P76 wd:Q628 ;
-	pq:P92 wd:Q1386 ;
-	pq:P93 wd:Q1386 .
+	pq:P92 wd:Q1385 ;
+	pq:P93 wd:Q1385 .
 
 wd:Q3248 p:P76 wds:Q3248-c2de73b7-95d7-4abe-a43a-9580d0e0fe11 .
 
@@ -513399,7 +513379,7 @@ wd:Q3248 p:P96 wds:Q3248-5e4b5566-a841-4d1b-a687-c411f5603d1a .
 wds:Q3248-5e4b5566-a841-4d1b-a687-c411f5603d1a a wikibase:Statement,
 		wikibase:BestRank ;
 	wikibase:rank wikibase:NormalRank ;
-	ps:P96 wd:Q1386 ;
+	ps:P96 wd:Q1385 ;
 	pq:P97 wd:Q4247 ;
 	pq:P55 wd:Q4805 .
 
@@ -513416,7 +513396,7 @@ wds:Q3248-c7f6f0f2-49c0-e1ee-5eae-40b9647228e4 a wikibase:Statement,
 		wikibase:BestRank ;
 	wikibase:rank wikibase:NormalRank ;
 	ps:P88 wd:Q4925 ;
-	pq:P92 wd:Q1386 .
+	pq:P92 wd:Q1385 .
 
 wd:Q3248 rdfs:label "小鼬鼠"@zh-cn ;
 	skos:prefLabel "小鼬鼠"@zh-cn ;
@@ -566312,19 +566292,19 @@ wd:Q3469 rdfs:label "月影"@zh-cn ;
 
 data:Q3470 a schema:Dataset ;
 	schema:about wd:Q3470 ;
-	schema:version "127304"^^xsd:integer ;
-	schema:dateModified "2024-04-01T13:38:29Z"^^xsd:dateTime ;
+	schema:version "143882"^^xsd:integer ;
+	schema:dateModified "2026-12-09T21:30:47Z"^^xsd:dateTime ;
 	wikibase:statements "14"^^xsd:integer ;
 	wikibase:sitelinks "7"^^xsd:integer ;
 	wikibase:identifiers "0"^^xsd:integer .
 
 wd:Q3470 a wikibase:Item .
 
-<https://warriors.fandom.com/wiki/Cloudberry_(RC)> a schema:Article ;
+<https://warriors.fandom.com/wiki/Cloudberry_(CotC)> a schema:Article ;
 	schema:about wd:Q3470 ;
 	schema:inLanguage "en" ;
 	schema:isPartOf <https://warriors.fandom.com/> ;
-	schema:name "Cloudberry (RC)"@en .
+	schema:name "Cloudberry (CotC)"@en .
 
 <https://lgdc.fandom.com/fr/wiki/Baie_des_Nu%C3%A9es> a schema:Article ;
 	schema:about wd:Q3470 ;
@@ -567055,19 +567035,19 @@ wd:Q3472 rdfs:label "云奔"@zh-cn ;
 
 data:Q3476 a schema:Dataset ;
 	schema:about wd:Q3476 ;
-	schema:version "124387"^^xsd:integer ;
-	schema:dateModified "2023-12-14T21:30:33Z"^^xsd:dateTime ;
+	schema:version "143883"^^xsd:integer ;
+	schema:dateModified "2026-12-09T21:30:53Z"^^xsd:dateTime ;
 	wikibase:statements "15"^^xsd:integer ;
 	wikibase:sitelinks "8"^^xsd:integer ;
 	wikibase:identifiers "0"^^xsd:integer .
 
 wd:Q3476 a wikibase:Item .
 
-<https://warriors.fandom.com/wiki/Cloudberry_(TC)> a schema:Article ;
+<https://warriors.fandom.com/wiki/Cloudberry_(GC)> a schema:Article ;
 	schema:about wd:Q3476 ;
 	schema:inLanguage "en" ;
 	schema:isPartOf <https://warriors.fandom.com/> ;
-	schema:name "Cloudberry (TC)"@en .
+	schema:name "Cloudberry (GC)"@en .
 
 <https://warriors-cats.fandom.com/ru/wiki/%D0%9C%D0%BE%D1%80%D0%BE%D1%88%D0%BA%D0%B0_(%D0%93%D1%80%D0%BE%D0%B7%D0%BE%D0%B2%D0%BE%D0%B5_%D0%BF%D0%BB%D0%B5%D0%BC%D1%8F)> a schema:Article ;
 	schema:about wd:Q3476 ;
@@ -687602,8 +687582,8 @@ wd:Q4425 rdfs:label "漫畫"@zh-tw ;
 
 data:Q4426 a schema:Dataset ;
 	schema:about wd:Q4426 ;
-	schema:version "143818"^^xsd:integer ;
-	schema:dateModified "2026-12-01T21:30:21Z"^^xsd:dateTime ;
+	schema:version "143824"^^xsd:integer ;
+	schema:dateModified "2026-12-06T11:29:21Z"^^xsd:dateTime ;
 	wikibase:statements "194"^^xsd:integer ;
 	wikibase:sitelinks "10"^^xsd:integer ;
 	wikibase:identifiers "0"^^xsd:integer .
@@ -708975,8 +708955,8 @@ wd:Q4728 rdfs:label "小木"@zh-tw ;
 
 data:Q4729 a schema:Dataset ;
 	schema:about wd:Q4729 ;
-	schema:version "80930"^^xsd:integer ;
-	schema:dateModified "2021-08-27T11:17:20Z"^^xsd:dateTime ;
+	schema:version "143825"^^xsd:integer ;
+	schema:dateModified "2026-12-06T11:29:54Z"^^xsd:dateTime ;
 	wikibase:statements "2"^^xsd:integer ;
 	wikibase:sitelinks "0"^^xsd:integer ;
 	wikibase:identifiers "0"^^xsd:integer .
@@ -709002,12 +708982,12 @@ wds:Q4729-C4DA8F22-6BD1-4559-981F-49105D6EC2D8 a wikibase:Statement,
 wd:Q4729 rdfs:label "Leopardstar's Honor, Prologue"@en ;
 	skos:prefLabel "Leopardstar's Honor, Prologue"@en ;
 	schema:name "Leopardstar's Honor, Prologue"@en ;
-	rdfs:label "《豹星的荣耀》引子"@zh-cn ;
-	skos:prefLabel "《豹星的荣耀》引子"@zh-cn ;
-	schema:name "《豹星的荣耀》引子"@zh-cn ;
-	rdfs:label "《豹星的荣耀》引子"@zh-hans ;
-	skos:prefLabel "《豹星的荣耀》引子"@zh-hans ;
-	schema:name "《豹星的荣耀》引子"@zh-hans ;
+	rdfs:label "《豹星的荣光》引子"@zh-cn ;
+	skos:prefLabel "《豹星的荣光》引子"@zh-cn ;
+	schema:name "《豹星的荣光》引子"@zh-cn ;
+	rdfs:label "《豹星的荣光》引子"@zh-hans ;
+	skos:prefLabel "《豹星的荣光》引子"@zh-hans ;
+	schema:name "《豹星的荣光》引子"@zh-hans ;
 	rdfs:label "《豹星的榮耀》序章"@zh-tw ;
 	skos:prefLabel "《豹星的榮耀》序章"@zh-tw ;
 	schema:name "《豹星的榮耀》序章"@zh-tw ;
@@ -709015,22 +708995,22 @@ wd:Q4729 rdfs:label "Leopardstar's Honor, Prologue"@en ;
 	skos:prefLabel "《豹星的榮耀》序章"@zh-hant ;
 	schema:name "《豹星的榮耀》序章"@zh-hant ;
 	schema:description "prologue chapter of Leopardstar's Honor"@en,
-		"《豹星的荣耀》的引子章节"@zh-cn,
-		"《豹星的荣耀》的引子章节"@zh-hans,
+		"《豹星的荣光》的引子章节"@zh-cn,
+		"《豹星的荣光》的引子章节"@zh-hans,
 		"《豹星的榮耀》的序章章節"@zh-tw,
 		"《豹星的榮耀》的序章章節"@zh-hant ;
 	skos:altLabel "SE14-0"@en,
 		"LS-0"@en,
 		"Leopardstar's Salvation-0"@en,
-		"豹星的荣耀 0"@zh-cn,
-		"豹星的荣耀 0"@zh-hans,
+		"豹星的荣光 0"@zh-cn,
+		"豹星的荣光 0"@zh-hans,
 		"豹星的榮耀 0"@zh-tw,
 		"豹星的榮耀 0"@zh-hant .
 
 data:Q4730 a schema:Dataset ;
 	schema:about wd:Q4730 ;
-	schema:version "80931"^^xsd:integer ;
-	schema:dateModified "2021-08-27T11:17:26Z"^^xsd:dateTime ;
+	schema:version "143847"^^xsd:integer ;
+	schema:dateModified "2026-12-06T11:31:19Z"^^xsd:dateTime ;
 	wikibase:statements "2"^^xsd:integer ;
 	wikibase:sitelinks "0"^^xsd:integer ;
 	wikibase:identifiers "0"^^xsd:integer .
@@ -709057,12 +709037,12 @@ wds:Q4730-E39F3D90-C48D-4062-BE66-CDFF8A1E3D85 a wikibase:Statement,
 wd:Q4730 rdfs:label "Leopardstar's Honor, Chapter 1"@en ;
 	skos:prefLabel "Leopardstar's Honor, Chapter 1"@en ;
 	schema:name "Leopardstar's Honor, Chapter 1"@en ;
-	rdfs:label "《豹星的荣耀》第一章"@zh-cn ;
-	skos:prefLabel "《豹星的荣耀》第一章"@zh-cn ;
-	schema:name "《豹星的荣耀》第一章"@zh-cn ;
-	rdfs:label "《豹星的荣耀》第一章"@zh-hans ;
-	skos:prefLabel "《豹星的荣耀》第一章"@zh-hans ;
-	schema:name "《豹星的荣耀》第一章"@zh-hans ;
+	rdfs:label "《豹星的荣光》第一章"@zh-cn ;
+	skos:prefLabel "《豹星的荣光》第一章"@zh-cn ;
+	schema:name "《豹星的荣光》第一章"@zh-cn ;
+	rdfs:label "《豹星的荣光》第一章"@zh-hans ;
+	skos:prefLabel "《豹星的荣光》第一章"@zh-hans ;
+	schema:name "《豹星的荣光》第一章"@zh-hans ;
 	rdfs:label "《豹星的榮耀》第一章"@zh-tw ;
 	skos:prefLabel "《豹星的榮耀》第一章"@zh-tw ;
 	schema:name "《豹星的榮耀》第一章"@zh-tw ;
@@ -709070,22 +709050,22 @@ wd:Q4730 rdfs:label "Leopardstar's Honor, Chapter 1"@en ;
 	skos:prefLabel "《豹星的榮耀》第一章"@zh-hant ;
 	schema:name "《豹星的榮耀》第一章"@zh-hant ;
 	schema:description "Chapter 1 of Leopardstar's Honor"@en,
-		"《豹星的荣耀》的第一章"@zh-cn,
-		"《豹星的荣耀》的第一章"@zh-hans,
+		"《豹星的荣光》的第一章"@zh-cn,
+		"《豹星的荣光》的第一章"@zh-hans,
 		"《豹星的榮耀》的第一章"@zh-tw,
 		"《豹星的榮耀》的第一章"@zh-hant ;
 	skos:altLabel "SE14-1"@en,
 		"LS-1"@en,
 		"Leopardstar's Salvation-1"@en,
-		"豹星的荣耀 1"@zh-cn,
-		"豹星的荣耀 1"@zh-hans,
+		"豹星的荣光 1"@zh-cn,
+		"豹星的荣光 1"@zh-hans,
 		"豹星的榮耀 1"@zh-tw,
 		"豹星的榮耀 1"@zh-hant .
 
 data:Q4731 a schema:Dataset ;
 	schema:about wd:Q4731 ;
-	schema:version "80932"^^xsd:integer ;
-	schema:dateModified "2021-08-27T11:17:32Z"^^xsd:dateTime ;
+	schema:version "143846"^^xsd:integer ;
+	schema:dateModified "2026-12-06T11:31:15Z"^^xsd:dateTime ;
 	wikibase:statements "2"^^xsd:integer ;
 	wikibase:sitelinks "0"^^xsd:integer ;
 	wikibase:identifiers "0"^^xsd:integer .
@@ -709112,12 +709092,12 @@ wds:Q4731-B540DAC9-361A-4CDF-B5AF-06FD5E519917 a wikibase:Statement,
 wd:Q4731 rdfs:label "Leopardstar's Honor, Chapter 2"@en ;
 	skos:prefLabel "Leopardstar's Honor, Chapter 2"@en ;
 	schema:name "Leopardstar's Honor, Chapter 2"@en ;
-	rdfs:label "《豹星的荣耀》第二章"@zh-cn ;
-	skos:prefLabel "《豹星的荣耀》第二章"@zh-cn ;
-	schema:name "《豹星的荣耀》第二章"@zh-cn ;
-	rdfs:label "《豹星的荣耀》第二章"@zh-hans ;
-	skos:prefLabel "《豹星的荣耀》第二章"@zh-hans ;
-	schema:name "《豹星的荣耀》第二章"@zh-hans ;
+	rdfs:label "《豹星的荣光》第二章"@zh-cn ;
+	skos:prefLabel "《豹星的荣光》第二章"@zh-cn ;
+	schema:name "《豹星的荣光》第二章"@zh-cn ;
+	rdfs:label "《豹星的荣光》第二章"@zh-hans ;
+	skos:prefLabel "《豹星的荣光》第二章"@zh-hans ;
+	schema:name "《豹星的荣光》第二章"@zh-hans ;
 	rdfs:label "《豹星的榮耀》第二章"@zh-tw ;
 	skos:prefLabel "《豹星的榮耀》第二章"@zh-tw ;
 	schema:name "《豹星的榮耀》第二章"@zh-tw ;
@@ -709125,22 +709105,22 @@ wd:Q4731 rdfs:label "Leopardstar's Honor, Chapter 2"@en ;
 	skos:prefLabel "《豹星的榮耀》第二章"@zh-hant ;
 	schema:name "《豹星的榮耀》第二章"@zh-hant ;
 	schema:description "Chapter 2 of Leopardstar's Honor"@en,
-		"《豹星的荣耀》的第二章"@zh-cn,
-		"《豹星的荣耀》的第二章"@zh-hans,
+		"《豹星的荣光》的第二章"@zh-cn,
+		"《豹星的荣光》的第二章"@zh-hans,
 		"《豹星的榮耀》的第二章"@zh-tw,
 		"《豹星的榮耀》的第二章"@zh-hant ;
 	skos:altLabel "SE14-2"@en,
 		"LS-2"@en,
 		"Leopardstar's Salvation-2"@en,
-		"豹星的荣耀 2"@zh-cn,
-		"豹星的荣耀 2"@zh-hans,
+		"豹星的荣光 2"@zh-cn,
+		"豹星的荣光 2"@zh-hans,
 		"豹星的榮耀 2"@zh-tw,
 		"豹星的榮耀 2"@zh-hant .
 
 data:Q4732 a schema:Dataset ;
 	schema:about wd:Q4732 ;
-	schema:version "80933"^^xsd:integer ;
-	schema:dateModified "2021-08-27T11:17:38Z"^^xsd:dateTime ;
+	schema:version "143849"^^xsd:integer ;
+	schema:dateModified "2026-12-06T11:31:26Z"^^xsd:dateTime ;
 	wikibase:statements "2"^^xsd:integer ;
 	wikibase:sitelinks "0"^^xsd:integer ;
 	wikibase:identifiers "0"^^xsd:integer .
@@ -709167,12 +709147,12 @@ wds:Q4732-18AB8EC6-9BC7-4CDC-AF21-D80650DF1BD7 a wikibase:Statement,
 wd:Q4732 rdfs:label "Leopardstar's Honor, Chapter 3"@en ;
 	skos:prefLabel "Leopardstar's Honor, Chapter 3"@en ;
 	schema:name "Leopardstar's Honor, Chapter 3"@en ;
-	rdfs:label "《豹星的荣耀》第三章"@zh-cn ;
-	skos:prefLabel "《豹星的荣耀》第三章"@zh-cn ;
-	schema:name "《豹星的荣耀》第三章"@zh-cn ;
-	rdfs:label "《豹星的荣耀》第三章"@zh-hans ;
-	skos:prefLabel "《豹星的荣耀》第三章"@zh-hans ;
-	schema:name "《豹星的荣耀》第三章"@zh-hans ;
+	rdfs:label "《豹星的荣光》第三章"@zh-cn ;
+	skos:prefLabel "《豹星的荣光》第三章"@zh-cn ;
+	schema:name "《豹星的荣光》第三章"@zh-cn ;
+	rdfs:label "《豹星的荣光》第三章"@zh-hans ;
+	skos:prefLabel "《豹星的荣光》第三章"@zh-hans ;
+	schema:name "《豹星的荣光》第三章"@zh-hans ;
 	rdfs:label "《豹星的榮耀》第三章"@zh-tw ;
 	skos:prefLabel "《豹星的榮耀》第三章"@zh-tw ;
 	schema:name "《豹星的榮耀》第三章"@zh-tw ;
@@ -709180,22 +709160,22 @@ wd:Q4732 rdfs:label "Leopardstar's Honor, Chapter 3"@en ;
 	skos:prefLabel "《豹星的榮耀》第三章"@zh-hant ;
 	schema:name "《豹星的榮耀》第三章"@zh-hant ;
 	schema:description "Chapter 3 of Leopardstar's Honor"@en,
-		"《豹星的荣耀》的第三章"@zh-cn,
-		"《豹星的荣耀》的第三章"@zh-hans,
+		"《豹星的荣光》的第三章"@zh-cn,
+		"《豹星的荣光》的第三章"@zh-hans,
 		"《豹星的榮耀》的第三章"@zh-tw,
 		"《豹星的榮耀》的第三章"@zh-hant ;
 	skos:altLabel "SE14-3"@en,
 		"LS-3"@en,
 		"Leopardstar's Salvation-3"@en,
-		"豹星的荣耀 3"@zh-cn,
-		"豹星的荣耀 3"@zh-hans,
+		"豹星的荣光 3"@zh-cn,
+		"豹星的荣光 3"@zh-hans,
 		"豹星的榮耀 3"@zh-tw,
 		"豹星的榮耀 3"@zh-hant .
 
 data:Q4733 a schema:Dataset ;
 	schema:about wd:Q4733 ;
-	schema:version "80934"^^xsd:integer ;
-	schema:dateModified "2021-08-27T11:17:44Z"^^xsd:dateTime ;
+	schema:version "143848"^^xsd:integer ;
+	schema:dateModified "2026-12-06T11:31:24Z"^^xsd:dateTime ;
 	wikibase:statements "2"^^xsd:integer ;
 	wikibase:sitelinks "0"^^xsd:integer ;
 	wikibase:identifiers "0"^^xsd:integer .
@@ -709222,12 +709202,12 @@ wds:Q4733-A6CE109A-3173-46D7-8B32-05CAFBCD8FAD a wikibase:Statement,
 wd:Q4733 rdfs:label "Leopardstar's Honor, Chapter 4"@en ;
 	skos:prefLabel "Leopardstar's Honor, Chapter 4"@en ;
 	schema:name "Leopardstar's Honor, Chapter 4"@en ;
-	rdfs:label "《豹星的荣耀》第四章"@zh-cn ;
-	skos:prefLabel "《豹星的荣耀》第四章"@zh-cn ;
-	schema:name "《豹星的荣耀》第四章"@zh-cn ;
-	rdfs:label "《豹星的荣耀》第四章"@zh-hans ;
-	skos:prefLabel "《豹星的荣耀》第四章"@zh-hans ;
-	schema:name "《豹星的荣耀》第四章"@zh-hans ;
+	rdfs:label "《豹星的荣光》第四章"@zh-cn ;
+	skos:prefLabel "《豹星的荣光》第四章"@zh-cn ;
+	schema:name "《豹星的荣光》第四章"@zh-cn ;
+	rdfs:label "《豹星的荣光》第四章"@zh-hans ;
+	skos:prefLabel "《豹星的荣光》第四章"@zh-hans ;
+	schema:name "《豹星的荣光》第四章"@zh-hans ;
 	rdfs:label "《豹星的榮耀》第四章"@zh-tw ;
 	skos:prefLabel "《豹星的榮耀》第四章"@zh-tw ;
 	schema:name "《豹星的榮耀》第四章"@zh-tw ;
@@ -709235,22 +709215,22 @@ wd:Q4733 rdfs:label "Leopardstar's Honor, Chapter 4"@en ;
 	skos:prefLabel "《豹星的榮耀》第四章"@zh-hant ;
 	schema:name "《豹星的榮耀》第四章"@zh-hant ;
 	schema:description "Chapter 4 of Leopardstar's Honor"@en,
-		"《豹星的荣耀》的第四章"@zh-cn,
-		"《豹星的荣耀》的第四章"@zh-hans,
+		"《豹星的荣光》的第四章"@zh-cn,
+		"《豹星的荣光》的第四章"@zh-hans,
 		"《豹星的榮耀》的第四章"@zh-tw,
 		"《豹星的榮耀》的第四章"@zh-hant ;
 	skos:altLabel "SE14-4"@en,
 		"LS-4"@en,
 		"Leopardstar's Salvation-4"@en,
-		"豹星的荣耀 4"@zh-cn,
-		"豹星的荣耀 4"@zh-hans,
+		"豹星的荣光 4"@zh-cn,
+		"豹星的荣光 4"@zh-hans,
 		"豹星的榮耀 4"@zh-tw,
 		"豹星的榮耀 4"@zh-hant .
 
 data:Q4734 a schema:Dataset ;
 	schema:about wd:Q4734 ;
-	schema:version "80935"^^xsd:integer ;
-	schema:dateModified "2021-08-27T11:17:50Z"^^xsd:dateTime ;
+	schema:version "143843"^^xsd:integer ;
+	schema:dateModified "2026-12-06T11:31:02Z"^^xsd:dateTime ;
 	wikibase:statements "2"^^xsd:integer ;
 	wikibase:sitelinks "0"^^xsd:integer ;
 	wikibase:identifiers "0"^^xsd:integer .
@@ -709277,12 +709257,12 @@ wds:Q4734-A016A6CB-8190-4DEE-82FC-A01C973CC15D a wikibase:Statement,
 wd:Q4734 rdfs:label "Leopardstar's Honor, Chapter 5"@en ;
 	skos:prefLabel "Leopardstar's Honor, Chapter 5"@en ;
 	schema:name "Leopardstar's Honor, Chapter 5"@en ;
-	rdfs:label "《豹星的荣耀》第五章"@zh-cn ;
-	skos:prefLabel "《豹星的荣耀》第五章"@zh-cn ;
-	schema:name "《豹星的荣耀》第五章"@zh-cn ;
-	rdfs:label "《豹星的荣耀》第五章"@zh-hans ;
-	skos:prefLabel "《豹星的荣耀》第五章"@zh-hans ;
-	schema:name "《豹星的荣耀》第五章"@zh-hans ;
+	rdfs:label "《豹星的荣光》第五章"@zh-cn ;
+	skos:prefLabel "《豹星的荣光》第五章"@zh-cn ;
+	schema:name "《豹星的荣光》第五章"@zh-cn ;
+	rdfs:label "《豹星的荣光》第五章"@zh-hans ;
+	skos:prefLabel "《豹星的荣光》第五章"@zh-hans ;
+	schema:name "《豹星的荣光》第五章"@zh-hans ;
 	rdfs:label "《豹星的榮耀》第五章"@zh-tw ;
 	skos:prefLabel "《豹星的榮耀》第五章"@zh-tw ;
 	schema:name "《豹星的榮耀》第五章"@zh-tw ;
@@ -709290,22 +709270,22 @@ wd:Q4734 rdfs:label "Leopardstar's Honor, Chapter 5"@en ;
 	skos:prefLabel "《豹星的榮耀》第五章"@zh-hant ;
 	schema:name "《豹星的榮耀》第五章"@zh-hant ;
 	schema:description "Chapter 5 of Leopardstar's Honor"@en,
-		"《豹星的荣耀》的第五章"@zh-cn,
-		"《豹星的荣耀》的第五章"@zh-hans,
+		"《豹星的荣光》的第五章"@zh-cn,
+		"《豹星的荣光》的第五章"@zh-hans,
 		"《豹星的榮耀》的第五章"@zh-tw,
 		"《豹星的榮耀》的第五章"@zh-hant ;
 	skos:altLabel "SE14-5"@en,
 		"LS-5"@en,
 		"Leopardstar's Salvation-5"@en,
-		"豹星的荣耀 5"@zh-cn,
-		"豹星的荣耀 5"@zh-hans,
+		"豹星的荣光 5"@zh-cn,
+		"豹星的荣光 5"@zh-hans,
 		"豹星的榮耀 5"@zh-tw,
 		"豹星的榮耀 5"@zh-hant .
 
 data:Q4735 a schema:Dataset ;
 	schema:about wd:Q4735 ;
-	schema:version "80936"^^xsd:integer ;
-	schema:dateModified "2021-08-27T11:17:56Z"^^xsd:dateTime ;
+	schema:version "143842"^^xsd:integer ;
+	schema:dateModified "2026-12-06T11:30:56Z"^^xsd:dateTime ;
 	wikibase:statements "2"^^xsd:integer ;
 	wikibase:sitelinks "0"^^xsd:integer ;
 	wikibase:identifiers "0"^^xsd:integer .
@@ -709332,12 +709312,12 @@ wds:Q4735-DC3A8926-E65E-4F83-9274-3DDEC04E699B a wikibase:Statement,
 wd:Q4735 rdfs:label "Leopardstar's Honor, Chapter 6"@en ;
 	skos:prefLabel "Leopardstar's Honor, Chapter 6"@en ;
 	schema:name "Leopardstar's Honor, Chapter 6"@en ;
-	rdfs:label "《豹星的荣耀》第六章"@zh-cn ;
-	skos:prefLabel "《豹星的荣耀》第六章"@zh-cn ;
-	schema:name "《豹星的荣耀》第六章"@zh-cn ;
-	rdfs:label "《豹星的荣耀》第六章"@zh-hans ;
-	skos:prefLabel "《豹星的荣耀》第六章"@zh-hans ;
-	schema:name "《豹星的荣耀》第六章"@zh-hans ;
+	rdfs:label "《豹星的荣光》第六章"@zh-cn ;
+	skos:prefLabel "《豹星的荣光》第六章"@zh-cn ;
+	schema:name "《豹星的荣光》第六章"@zh-cn ;
+	rdfs:label "《豹星的荣光》第六章"@zh-hans ;
+	skos:prefLabel "《豹星的荣光》第六章"@zh-hans ;
+	schema:name "《豹星的荣光》第六章"@zh-hans ;
 	rdfs:label "《豹星的榮耀》第六章"@zh-tw ;
 	skos:prefLabel "《豹星的榮耀》第六章"@zh-tw ;
 	schema:name "《豹星的榮耀》第六章"@zh-tw ;
@@ -709345,22 +709325,22 @@ wd:Q4735 rdfs:label "Leopardstar's Honor, Chapter 6"@en ;
 	skos:prefLabel "《豹星的榮耀》第六章"@zh-hant ;
 	schema:name "《豹星的榮耀》第六章"@zh-hant ;
 	schema:description "Chapter 6 of Leopardstar's Honor"@en,
-		"《豹星的荣耀》的第六章"@zh-cn,
-		"《豹星的荣耀》的第六章"@zh-hans,
+		"《豹星的荣光》的第六章"@zh-cn,
+		"《豹星的荣光》的第六章"@zh-hans,
 		"《豹星的榮耀》的第六章"@zh-tw,
 		"《豹星的榮耀》的第六章"@zh-hant ;
 	skos:altLabel "SE14-6"@en,
 		"LS-6"@en,
 		"Leopardstar's Salvation-6"@en,
-		"豹星的荣耀 6"@zh-cn,
-		"豹星的荣耀 6"@zh-hans,
+		"豹星的荣光 6"@zh-cn,
+		"豹星的荣光 6"@zh-hans,
 		"豹星的榮耀 6"@zh-tw,
 		"豹星的榮耀 6"@zh-hant .
 
 data:Q4736 a schema:Dataset ;
 	schema:about wd:Q4736 ;
-	schema:version "80937"^^xsd:integer ;
-	schema:dateModified "2021-08-27T11:18:02Z"^^xsd:dateTime ;
+	schema:version "143845"^^xsd:integer ;
+	schema:dateModified "2026-12-06T11:31:11Z"^^xsd:dateTime ;
 	wikibase:statements "2"^^xsd:integer ;
 	wikibase:sitelinks "0"^^xsd:integer ;
 	wikibase:identifiers "0"^^xsd:integer .
@@ -709387,12 +709367,12 @@ wds:Q4736-7CB47B04-CFD0-4D50-A2E0-30ED0F4B25C7 a wikibase:Statement,
 wd:Q4736 rdfs:label "Leopardstar's Honor, Chapter 7"@en ;
 	skos:prefLabel "Leopardstar's Honor, Chapter 7"@en ;
 	schema:name "Leopardstar's Honor, Chapter 7"@en ;
-	rdfs:label "《豹星的荣耀》第七章"@zh-cn ;
-	skos:prefLabel "《豹星的荣耀》第七章"@zh-cn ;
-	schema:name "《豹星的荣耀》第七章"@zh-cn ;
-	rdfs:label "《豹星的荣耀》第七章"@zh-hans ;
-	skos:prefLabel "《豹星的荣耀》第七章"@zh-hans ;
-	schema:name "《豹星的荣耀》第七章"@zh-hans ;
+	rdfs:label "《豹星的荣光》第七章"@zh-cn ;
+	skos:prefLabel "《豹星的荣光》第七章"@zh-cn ;
+	schema:name "《豹星的荣光》第七章"@zh-cn ;
+	rdfs:label "《豹星的荣光》第七章"@zh-hans ;
+	skos:prefLabel "《豹星的荣光》第七章"@zh-hans ;
+	schema:name "《豹星的荣光》第七章"@zh-hans ;
 	rdfs:label "《豹星的榮耀》第七章"@zh-tw ;
 	skos:prefLabel "《豹星的榮耀》第七章"@zh-tw ;
 	schema:name "《豹星的榮耀》第七章"@zh-tw ;
@@ -709400,22 +709380,22 @@ wd:Q4736 rdfs:label "Leopardstar's Honor, Chapter 7"@en ;
 	skos:prefLabel "《豹星的榮耀》第七章"@zh-hant ;
 	schema:name "《豹星的榮耀》第七章"@zh-hant ;
 	schema:description "Chapter 7 of Leopardstar's Honor"@en,
-		"《豹星的荣耀》的第七章"@zh-cn,
-		"《豹星的荣耀》的第七章"@zh-hans,
+		"《豹星的荣光》的第七章"@zh-cn,
+		"《豹星的荣光》的第七章"@zh-hans,
 		"《豹星的榮耀》的第七章"@zh-tw,
 		"《豹星的榮耀》的第七章"@zh-hant ;
 	skos:altLabel "SE14-7"@en,
 		"LS-7"@en,
 		"Leopardstar's Salvation-7"@en,
-		"豹星的荣耀 7"@zh-cn,
-		"豹星的荣耀 7"@zh-hans,
+		"豹星的荣光 7"@zh-cn,
+		"豹星的荣光 7"@zh-hans,
 		"豹星的榮耀 7"@zh-tw,
 		"豹星的榮耀 7"@zh-hant .
 
 data:Q4737 a schema:Dataset ;
 	schema:about wd:Q4737 ;
-	schema:version "80938"^^xsd:integer ;
-	schema:dateModified "2021-08-27T11:18:08Z"^^xsd:dateTime ;
+	schema:version "143844"^^xsd:integer ;
+	schema:dateModified "2026-12-06T11:31:04Z"^^xsd:dateTime ;
 	wikibase:statements "2"^^xsd:integer ;
 	wikibase:sitelinks "0"^^xsd:integer ;
 	wikibase:identifiers "0"^^xsd:integer .
@@ -709442,12 +709422,12 @@ wds:Q4737-93871CE1-920D-4FDC-9C59-98020F1AFC44 a wikibase:Statement,
 wd:Q4737 rdfs:label "Leopardstar's Honor, Chapter 8"@en ;
 	skos:prefLabel "Leopardstar's Honor, Chapter 8"@en ;
 	schema:name "Leopardstar's Honor, Chapter 8"@en ;
-	rdfs:label "《豹星的荣耀》第八章"@zh-cn ;
-	skos:prefLabel "《豹星的荣耀》第八章"@zh-cn ;
-	schema:name "《豹星的荣耀》第八章"@zh-cn ;
-	rdfs:label "《豹星的荣耀》第八章"@zh-hans ;
-	skos:prefLabel "《豹星的荣耀》第八章"@zh-hans ;
-	schema:name "《豹星的荣耀》第八章"@zh-hans ;
+	rdfs:label "《豹星的荣光》第八章"@zh-cn ;
+	skos:prefLabel "《豹星的荣光》第八章"@zh-cn ;
+	schema:name "《豹星的荣光》第八章"@zh-cn ;
+	rdfs:label "《豹星的荣光》第八章"@zh-hans ;
+	skos:prefLabel "《豹星的荣光》第八章"@zh-hans ;
+	schema:name "《豹星的荣光》第八章"@zh-hans ;
 	rdfs:label "《豹星的榮耀》第八章"@zh-tw ;
 	skos:prefLabel "《豹星的榮耀》第八章"@zh-tw ;
 	schema:name "《豹星的榮耀》第八章"@zh-tw ;
@@ -709455,22 +709435,22 @@ wd:Q4737 rdfs:label "Leopardstar's Honor, Chapter 8"@en ;
 	skos:prefLabel "《豹星的榮耀》第八章"@zh-hant ;
 	schema:name "《豹星的榮耀》第八章"@zh-hant ;
 	schema:description "Chapter 8 of Leopardstar's Honor"@en,
-		"《豹星的荣耀》的第八章"@zh-cn,
-		"《豹星的荣耀》的第八章"@zh-hans,
+		"《豹星的荣光》的第八章"@zh-cn,
+		"《豹星的荣光》的第八章"@zh-hans,
 		"《豹星的榮耀》的第八章"@zh-tw,
 		"《豹星的榮耀》的第八章"@zh-hant ;
 	skos:altLabel "SE14-8"@en,
 		"LS-8"@en,
 		"Leopardstar's Salvation-8"@en,
-		"豹星的荣耀 8"@zh-cn,
-		"豹星的荣耀 8"@zh-hans,
+		"豹星的荣光 8"@zh-cn,
+		"豹星的荣光 8"@zh-hans,
 		"豹星的榮耀 8"@zh-tw,
 		"豹星的榮耀 8"@zh-hant .
 
 data:Q4738 a schema:Dataset ;
 	schema:about wd:Q4738 ;
-	schema:version "80939"^^xsd:integer ;
-	schema:dateModified "2021-08-27T11:18:13Z"^^xsd:dateTime ;
+	schema:version "143851"^^xsd:integer ;
+	schema:dateModified "2026-12-06T11:31:32Z"^^xsd:dateTime ;
 	wikibase:statements "2"^^xsd:integer ;
 	wikibase:sitelinks "0"^^xsd:integer ;
 	wikibase:identifiers "0"^^xsd:integer .
@@ -709497,12 +709477,12 @@ wds:Q4738-34410235-9D64-4650-B721-AACD0B281AC9 a wikibase:Statement,
 wd:Q4738 rdfs:label "Leopardstar's Honor, Chapter 9"@en ;
 	skos:prefLabel "Leopardstar's Honor, Chapter 9"@en ;
 	schema:name "Leopardstar's Honor, Chapter 9"@en ;
-	rdfs:label "《豹星的荣耀》第九章"@zh-cn ;
-	skos:prefLabel "《豹星的荣耀》第九章"@zh-cn ;
-	schema:name "《豹星的荣耀》第九章"@zh-cn ;
-	rdfs:label "《豹星的荣耀》第九章"@zh-hans ;
-	skos:prefLabel "《豹星的荣耀》第九章"@zh-hans ;
-	schema:name "《豹星的荣耀》第九章"@zh-hans ;
+	rdfs:label "《豹星的荣光》第九章"@zh-cn ;
+	skos:prefLabel "《豹星的荣光》第九章"@zh-cn ;
+	schema:name "《豹星的荣光》第九章"@zh-cn ;
+	rdfs:label "《豹星的荣光》第九章"@zh-hans ;
+	skos:prefLabel "《豹星的荣光》第九章"@zh-hans ;
+	schema:name "《豹星的荣光》第九章"@zh-hans ;
 	rdfs:label "《豹星的榮耀》第九章"@zh-tw ;
 	skos:prefLabel "《豹星的榮耀》第九章"@zh-tw ;
 	schema:name "《豹星的榮耀》第九章"@zh-tw ;
@@ -709510,22 +709490,22 @@ wd:Q4738 rdfs:label "Leopardstar's Honor, Chapter 9"@en ;
 	skos:prefLabel "《豹星的榮耀》第九章"@zh-hant ;
 	schema:name "《豹星的榮耀》第九章"@zh-hant ;
 	schema:description "Chapter 9 of Leopardstar's Honor"@en,
-		"《豹星的荣耀》的第九章"@zh-cn,
-		"《豹星的荣耀》的第九章"@zh-hans,
+		"《豹星的荣光》的第九章"@zh-cn,
+		"《豹星的荣光》的第九章"@zh-hans,
 		"《豹星的榮耀》的第九章"@zh-tw,
 		"《豹星的榮耀》的第九章"@zh-hant ;
 	skos:altLabel "SE14-9"@en,
 		"LS-9"@en,
 		"Leopardstar's Salvation-9"@en,
-		"豹星的荣耀 9"@zh-cn,
-		"豹星的荣耀 9"@zh-hans,
+		"豹星的荣光 9"@zh-cn,
+		"豹星的荣光 9"@zh-hans,
 		"豹星的榮耀 9"@zh-tw,
 		"豹星的榮耀 9"@zh-hant .
 
 data:Q4739 a schema:Dataset ;
 	schema:about wd:Q4739 ;
-	schema:version "80940"^^xsd:integer ;
-	schema:dateModified "2021-08-27T11:18:19Z"^^xsd:dateTime ;
+	schema:version "143850"^^xsd:integer ;
+	schema:dateModified "2026-12-06T11:31:29Z"^^xsd:dateTime ;
 	wikibase:statements "2"^^xsd:integer ;
 	wikibase:sitelinks "0"^^xsd:integer ;
 	wikibase:identifiers "0"^^xsd:integer .
@@ -709552,12 +709532,12 @@ wds:Q4739-C10F90EC-1042-49C9-9B4B-023670D24F70 a wikibase:Statement,
 wd:Q4739 rdfs:label "Leopardstar's Honor, Chapter 10"@en ;
 	skos:prefLabel "Leopardstar's Honor, Chapter 10"@en ;
 	schema:name "Leopardstar's Honor, Chapter 10"@en ;
-	rdfs:label "《豹星的荣耀》第十章"@zh-cn ;
-	skos:prefLabel "《豹星的荣耀》第十章"@zh-cn ;
-	schema:name "《豹星的荣耀》第十章"@zh-cn ;
-	rdfs:label "《豹星的荣耀》第十章"@zh-hans ;
-	skos:prefLabel "《豹星的荣耀》第十章"@zh-hans ;
-	schema:name "《豹星的荣耀》第十章"@zh-hans ;
+	rdfs:label "《豹星的荣光》第十章"@zh-cn ;
+	skos:prefLabel "《豹星的荣光》第十章"@zh-cn ;
+	schema:name "《豹星的荣光》第十章"@zh-cn ;
+	rdfs:label "《豹星的荣光》第十章"@zh-hans ;
+	skos:prefLabel "《豹星的荣光》第十章"@zh-hans ;
+	schema:name "《豹星的荣光》第十章"@zh-hans ;
 	rdfs:label "《豹星的榮耀》第十章"@zh-tw ;
 	skos:prefLabel "《豹星的榮耀》第十章"@zh-tw ;
 	schema:name "《豹星的榮耀》第十章"@zh-tw ;
@@ -709565,22 +709545,22 @@ wd:Q4739 rdfs:label "Leopardstar's Honor, Chapter 10"@en ;
 	skos:prefLabel "《豹星的榮耀》第十章"@zh-hant ;
 	schema:name "《豹星的榮耀》第十章"@zh-hant ;
 	schema:description "Chapter 10 of Leopardstar's Honor"@en,
-		"《豹星的荣耀》的第十章"@zh-cn,
-		"《豹星的荣耀》的第十章"@zh-hans,
+		"《豹星的荣光》的第十章"@zh-cn,
+		"《豹星的荣光》的第十章"@zh-hans,
 		"《豹星的榮耀》的第十章"@zh-tw,
 		"《豹星的榮耀》的第十章"@zh-hant ;
 	skos:altLabel "SE14-10"@en,
 		"LS-10"@en,
 		"Leopardstar's Salvation-10"@en,
-		"豹星的荣耀 10"@zh-cn,
-		"豹星的荣耀 10"@zh-hans,
+		"豹星的荣光 10"@zh-cn,
+		"豹星的荣光 10"@zh-hans,
 		"豹星的榮耀 10"@zh-tw,
 		"豹星的榮耀 10"@zh-hant .
 
 data:Q4740 a schema:Dataset ;
 	schema:about wd:Q4740 ;
-	schema:version "80941"^^xsd:integer ;
-	schema:dateModified "2021-08-27T11:18:25Z"^^xsd:dateTime ;
+	schema:version "143826"^^xsd:integer ;
+	schema:dateModified "2026-12-06T11:29:57Z"^^xsd:dateTime ;
 	wikibase:statements "2"^^xsd:integer ;
 	wikibase:sitelinks "0"^^xsd:integer ;
 	wikibase:identifiers "0"^^xsd:integer .
@@ -709607,12 +709587,12 @@ wds:Q4740-CCE118AA-4813-4E70-A7D3-625715971775 a wikibase:Statement,
 wd:Q4740 rdfs:label "Leopardstar's Honor, Chapter 11"@en ;
 	skos:prefLabel "Leopardstar's Honor, Chapter 11"@en ;
 	schema:name "Leopardstar's Honor, Chapter 11"@en ;
-	rdfs:label "《豹星的荣耀》第十一章"@zh-cn ;
-	skos:prefLabel "《豹星的荣耀》第十一章"@zh-cn ;
-	schema:name "《豹星的荣耀》第十一章"@zh-cn ;
-	rdfs:label "《豹星的荣耀》第十一章"@zh-hans ;
-	skos:prefLabel "《豹星的荣耀》第十一章"@zh-hans ;
-	schema:name "《豹星的荣耀》第十一章"@zh-hans ;
+	rdfs:label "《豹星的荣光》第十一章"@zh-cn ;
+	skos:prefLabel "《豹星的荣光》第十一章"@zh-cn ;
+	schema:name "《豹星的荣光》第十一章"@zh-cn ;
+	rdfs:label "《豹星的荣光》第十一章"@zh-hans ;
+	skos:prefLabel "《豹星的荣光》第十一章"@zh-hans ;
+	schema:name "《豹星的荣光》第十一章"@zh-hans ;
 	rdfs:label "《豹星的榮耀》第十一章"@zh-tw ;
 	skos:prefLabel "《豹星的榮耀》第十一章"@zh-tw ;
 	schema:name "《豹星的榮耀》第十一章"@zh-tw ;
@@ -709620,22 +709600,22 @@ wd:Q4740 rdfs:label "Leopardstar's Honor, Chapter 11"@en ;
 	skos:prefLabel "《豹星的榮耀》第十一章"@zh-hant ;
 	schema:name "《豹星的榮耀》第十一章"@zh-hant ;
 	schema:description "Chapter 11 of Leopardstar's Honor"@en,
-		"《豹星的荣耀》的第十一章"@zh-cn,
-		"《豹星的荣耀》的第十一章"@zh-hans,
+		"《豹星的荣光》的第十一章"@zh-cn,
+		"《豹星的荣光》的第十一章"@zh-hans,
 		"《豹星的榮耀》的第十一章"@zh-tw,
 		"《豹星的榮耀》的第十一章"@zh-hant ;
 	skos:altLabel "SE14-11"@en,
 		"LS-11"@en,
 		"Leopardstar's Salvation-11"@en,
-		"豹星的荣耀 11"@zh-cn,
-		"豹星的荣耀 11"@zh-hans,
+		"豹星的荣光 11"@zh-cn,
+		"豹星的荣光 11"@zh-hans,
 		"豹星的榮耀 11"@zh-tw,
 		"豹星的榮耀 11"@zh-hant .
 
 data:Q4741 a schema:Dataset ;
 	schema:about wd:Q4741 ;
-	schema:version "80942"^^xsd:integer ;
-	schema:dateModified "2021-08-27T11:18:31Z"^^xsd:dateTime ;
+	schema:version "143827"^^xsd:integer ;
+	schema:dateModified "2026-12-06T11:30:01Z"^^xsd:dateTime ;
 	wikibase:statements "2"^^xsd:integer ;
 	wikibase:sitelinks "0"^^xsd:integer ;
 	wikibase:identifiers "0"^^xsd:integer .
@@ -709662,12 +709642,12 @@ wds:Q4741-1EECBC19-A372-442A-9BBF-08C6BB792FB5 a wikibase:Statement,
 wd:Q4741 rdfs:label "Leopardstar's Honor, Chapter 12"@en ;
 	skos:prefLabel "Leopardstar's Honor, Chapter 12"@en ;
 	schema:name "Leopardstar's Honor, Chapter 12"@en ;
-	rdfs:label "《豹星的荣耀》第十二章"@zh-cn ;
-	skos:prefLabel "《豹星的荣耀》第十二章"@zh-cn ;
-	schema:name "《豹星的荣耀》第十二章"@zh-cn ;
-	rdfs:label "《豹星的荣耀》第十二章"@zh-hans ;
-	skos:prefLabel "《豹星的荣耀》第十二章"@zh-hans ;
-	schema:name "《豹星的荣耀》第十二章"@zh-hans ;
+	rdfs:label "《豹星的荣光》第十二章"@zh-cn ;
+	skos:prefLabel "《豹星的荣光》第十二章"@zh-cn ;
+	schema:name "《豹星的荣光》第十二章"@zh-cn ;
+	rdfs:label "《豹星的荣光》第十二章"@zh-hans ;
+	skos:prefLabel "《豹星的荣光》第十二章"@zh-hans ;
+	schema:name "《豹星的荣光》第十二章"@zh-hans ;
 	rdfs:label "《豹星的榮耀》第十二章"@zh-tw ;
 	skos:prefLabel "《豹星的榮耀》第十二章"@zh-tw ;
 	schema:name "《豹星的榮耀》第十二章"@zh-tw ;
@@ -709675,22 +709655,22 @@ wd:Q4741 rdfs:label "Leopardstar's Honor, Chapter 12"@en ;
 	skos:prefLabel "《豹星的榮耀》第十二章"@zh-hant ;
 	schema:name "《豹星的榮耀》第十二章"@zh-hant ;
 	schema:description "Chapter 12 of Leopardstar's Honor"@en,
-		"《豹星的荣耀》的第十二章"@zh-cn,
-		"《豹星的荣耀》的第十二章"@zh-hans,
+		"《豹星的荣光》的第十二章"@zh-cn,
+		"《豹星的荣光》的第十二章"@zh-hans,
 		"《豹星的榮耀》的第十二章"@zh-tw,
 		"《豹星的榮耀》的第十二章"@zh-hant ;
 	skos:altLabel "SE14-12"@en,
 		"LS-12"@en,
 		"Leopardstar's Salvation-12"@en,
-		"豹星的荣耀 12"@zh-cn,
-		"豹星的荣耀 12"@zh-hans,
+		"豹星的荣光 12"@zh-cn,
+		"豹星的荣光 12"@zh-hans,
 		"豹星的榮耀 12"@zh-tw,
 		"豹星的榮耀 12"@zh-hant .
 
 data:Q4742 a schema:Dataset ;
 	schema:about wd:Q4742 ;
-	schema:version "80943"^^xsd:integer ;
-	schema:dateModified "2021-08-27T11:18:36Z"^^xsd:dateTime ;
+	schema:version "143828"^^xsd:integer ;
+	schema:dateModified "2026-12-06T11:30:05Z"^^xsd:dateTime ;
 	wikibase:statements "2"^^xsd:integer ;
 	wikibase:sitelinks "0"^^xsd:integer ;
 	wikibase:identifiers "0"^^xsd:integer .
@@ -709717,12 +709697,12 @@ wds:Q4742-6431D5C3-08A4-48A0-B322-630F86DAC26F a wikibase:Statement,
 wd:Q4742 rdfs:label "Leopardstar's Honor, Chapter 13"@en ;
 	skos:prefLabel "Leopardstar's Honor, Chapter 13"@en ;
 	schema:name "Leopardstar's Honor, Chapter 13"@en ;
-	rdfs:label "《豹星的荣耀》第十三章"@zh-cn ;
-	skos:prefLabel "《豹星的荣耀》第十三章"@zh-cn ;
-	schema:name "《豹星的荣耀》第十三章"@zh-cn ;
-	rdfs:label "《豹星的荣耀》第十三章"@zh-hans ;
-	skos:prefLabel "《豹星的荣耀》第十三章"@zh-hans ;
-	schema:name "《豹星的荣耀》第十三章"@zh-hans ;
+	rdfs:label "《豹星的荣光》第十三章"@zh-cn ;
+	skos:prefLabel "《豹星的荣光》第十三章"@zh-cn ;
+	schema:name "《豹星的荣光》第十三章"@zh-cn ;
+	rdfs:label "《豹星的荣光》第十三章"@zh-hans ;
+	skos:prefLabel "《豹星的荣光》第十三章"@zh-hans ;
+	schema:name "《豹星的荣光》第十三章"@zh-hans ;
 	rdfs:label "《豹星的榮耀》第十三章"@zh-tw ;
 	skos:prefLabel "《豹星的榮耀》第十三章"@zh-tw ;
 	schema:name "《豹星的榮耀》第十三章"@zh-tw ;
@@ -709730,22 +709710,22 @@ wd:Q4742 rdfs:label "Leopardstar's Honor, Chapter 13"@en ;
 	skos:prefLabel "《豹星的榮耀》第十三章"@zh-hant ;
 	schema:name "《豹星的榮耀》第十三章"@zh-hant ;
 	schema:description "Chapter 13 of Leopardstar's Honor"@en,
-		"《豹星的荣耀》的第十三章"@zh-cn,
-		"《豹星的荣耀》的第十三章"@zh-hans,
+		"《豹星的荣光》的第十三章"@zh-cn,
+		"《豹星的荣光》的第十三章"@zh-hans,
 		"《豹星的榮耀》的第十三章"@zh-tw,
 		"《豹星的榮耀》的第十三章"@zh-hant ;
 	skos:altLabel "SE14-13"@en,
 		"LS-13"@en,
 		"Leopardstar's Salvation-13"@en,
-		"豹星的荣耀 13"@zh-cn,
-		"豹星的荣耀 13"@zh-hans,
+		"豹星的荣光 13"@zh-cn,
+		"豹星的荣光 13"@zh-hans,
 		"豹星的榮耀 13"@zh-tw,
 		"豹星的榮耀 13"@zh-hant .
 
 data:Q4743 a schema:Dataset ;
 	schema:about wd:Q4743 ;
-	schema:version "80944"^^xsd:integer ;
-	schema:dateModified "2021-08-27T11:18:42Z"^^xsd:dateTime ;
+	schema:version "143829"^^xsd:integer ;
+	schema:dateModified "2026-12-06T11:30:09Z"^^xsd:dateTime ;
 	wikibase:statements "2"^^xsd:integer ;
 	wikibase:sitelinks "0"^^xsd:integer ;
 	wikibase:identifiers "0"^^xsd:integer .
@@ -709772,12 +709752,12 @@ wds:Q4743-54390FF7-45B8-4732-8044-BE537D5668AB a wikibase:Statement,
 wd:Q4743 rdfs:label "Leopardstar's Honor, Chapter 14"@en ;
 	skos:prefLabel "Leopardstar's Honor, Chapter 14"@en ;
 	schema:name "Leopardstar's Honor, Chapter 14"@en ;
-	rdfs:label "《豹星的荣耀》第十四章"@zh-cn ;
-	skos:prefLabel "《豹星的荣耀》第十四章"@zh-cn ;
-	schema:name "《豹星的荣耀》第十四章"@zh-cn ;
-	rdfs:label "《豹星的荣耀》第十四章"@zh-hans ;
-	skos:prefLabel "《豹星的荣耀》第十四章"@zh-hans ;
-	schema:name "《豹星的荣耀》第十四章"@zh-hans ;
+	rdfs:label "《豹星的荣光》第十四章"@zh-cn ;
+	skos:prefLabel "《豹星的荣光》第十四章"@zh-cn ;
+	schema:name "《豹星的荣光》第十四章"@zh-cn ;
+	rdfs:label "《豹星的荣光》第十四章"@zh-hans ;
+	skos:prefLabel "《豹星的荣光》第十四章"@zh-hans ;
+	schema:name "《豹星的荣光》第十四章"@zh-hans ;
 	rdfs:label "《豹星的榮耀》第十四章"@zh-tw ;
 	skos:prefLabel "《豹星的榮耀》第十四章"@zh-tw ;
 	schema:name "《豹星的榮耀》第十四章"@zh-tw ;
@@ -709785,22 +709765,22 @@ wd:Q4743 rdfs:label "Leopardstar's Honor, Chapter 14"@en ;
 	skos:prefLabel "《豹星的榮耀》第十四章"@zh-hant ;
 	schema:name "《豹星的榮耀》第十四章"@zh-hant ;
 	schema:description "Chapter 14 of Leopardstar's Honor"@en,
-		"《豹星的荣耀》的第十四章"@zh-cn,
-		"《豹星的荣耀》的第十四章"@zh-hans,
+		"《豹星的荣光》的第十四章"@zh-cn,
+		"《豹星的荣光》的第十四章"@zh-hans,
 		"《豹星的榮耀》的第十四章"@zh-tw,
 		"《豹星的榮耀》的第十四章"@zh-hant ;
 	skos:altLabel "SE14-14"@en,
 		"LS-14"@en,
 		"Leopardstar's Salvation-14"@en,
-		"豹星的荣耀 14"@zh-cn,
-		"豹星的荣耀 14"@zh-hans,
+		"豹星的荣光 14"@zh-cn,
+		"豹星的荣光 14"@zh-hans,
 		"豹星的榮耀 14"@zh-tw,
 		"豹星的榮耀 14"@zh-hant .
 
 data:Q4744 a schema:Dataset ;
 	schema:about wd:Q4744 ;
-	schema:version "80945"^^xsd:integer ;
-	schema:dateModified "2021-08-27T11:18:48Z"^^xsd:dateTime ;
+	schema:version "143830"^^xsd:integer ;
+	schema:dateModified "2026-12-06T11:30:12Z"^^xsd:dateTime ;
 	wikibase:statements "2"^^xsd:integer ;
 	wikibase:sitelinks "0"^^xsd:integer ;
 	wikibase:identifiers "0"^^xsd:integer .
@@ -709827,12 +709807,12 @@ wds:Q4744-0694831D-1FD5-4A76-BF12-876F72325A59 a wikibase:Statement,
 wd:Q4744 rdfs:label "Leopardstar's Honor, Chapter 15"@en ;
 	skos:prefLabel "Leopardstar's Honor, Chapter 15"@en ;
 	schema:name "Leopardstar's Honor, Chapter 15"@en ;
-	rdfs:label "《豹星的荣耀》第十五章"@zh-cn ;
-	skos:prefLabel "《豹星的荣耀》第十五章"@zh-cn ;
-	schema:name "《豹星的荣耀》第十五章"@zh-cn ;
-	rdfs:label "《豹星的荣耀》第十五章"@zh-hans ;
-	skos:prefLabel "《豹星的荣耀》第十五章"@zh-hans ;
-	schema:name "《豹星的荣耀》第十五章"@zh-hans ;
+	rdfs:label "《豹星的荣光》第十五章"@zh-cn ;
+	skos:prefLabel "《豹星的荣光》第十五章"@zh-cn ;
+	schema:name "《豹星的荣光》第十五章"@zh-cn ;
+	rdfs:label "《豹星的荣光》第十五章"@zh-hans ;
+	skos:prefLabel "《豹星的荣光》第十五章"@zh-hans ;
+	schema:name "《豹星的荣光》第十五章"@zh-hans ;
 	rdfs:label "《豹星的榮耀》第十五章"@zh-tw ;
 	skos:prefLabel "《豹星的榮耀》第十五章"@zh-tw ;
 	schema:name "《豹星的榮耀》第十五章"@zh-tw ;
@@ -709840,22 +709820,22 @@ wd:Q4744 rdfs:label "Leopardstar's Honor, Chapter 15"@en ;
 	skos:prefLabel "《豹星的榮耀》第十五章"@zh-hant ;
 	schema:name "《豹星的榮耀》第十五章"@zh-hant ;
 	schema:description "Chapter 15 of Leopardstar's Honor"@en,
-		"《豹星的荣耀》的第十五章"@zh-cn,
-		"《豹星的荣耀》的第十五章"@zh-hans,
+		"《豹星的荣光》的第十五章"@zh-cn,
+		"《豹星的荣光》的第十五章"@zh-hans,
 		"《豹星的榮耀》的第十五章"@zh-tw,
 		"《豹星的榮耀》的第十五章"@zh-hant ;
 	skos:altLabel "SE14-15"@en,
 		"LS-15"@en,
 		"Leopardstar's Salvation-15"@en,
-		"豹星的荣耀 15"@zh-cn,
-		"豹星的荣耀 15"@zh-hans,
+		"豹星的荣光 15"@zh-cn,
+		"豹星的荣光 15"@zh-hans,
 		"豹星的榮耀 15"@zh-tw,
 		"豹星的榮耀 15"@zh-hant .
 
 data:Q4745 a schema:Dataset ;
 	schema:about wd:Q4745 ;
-	schema:version "80946"^^xsd:integer ;
-	schema:dateModified "2021-08-27T11:18:54Z"^^xsd:dateTime ;
+	schema:version "143831"^^xsd:integer ;
+	schema:dateModified "2026-12-06T11:30:15Z"^^xsd:dateTime ;
 	wikibase:statements "2"^^xsd:integer ;
 	wikibase:sitelinks "0"^^xsd:integer ;
 	wikibase:identifiers "0"^^xsd:integer .
@@ -709882,12 +709862,12 @@ wds:Q4745-CCE1A68A-D922-4BFD-A178-2677399951A7 a wikibase:Statement,
 wd:Q4745 rdfs:label "Leopardstar's Honor, Chapter 16"@en ;
 	skos:prefLabel "Leopardstar's Honor, Chapter 16"@en ;
 	schema:name "Leopardstar's Honor, Chapter 16"@en ;
-	rdfs:label "《豹星的荣耀》第十六章"@zh-cn ;
-	skos:prefLabel "《豹星的荣耀》第十六章"@zh-cn ;
-	schema:name "《豹星的荣耀》第十六章"@zh-cn ;
-	rdfs:label "《豹星的荣耀》第十六章"@zh-hans ;
-	skos:prefLabel "《豹星的荣耀》第十六章"@zh-hans ;
-	schema:name "《豹星的荣耀》第十六章"@zh-hans ;
+	rdfs:label "《豹星的荣光》第十六章"@zh-cn ;
+	skos:prefLabel "《豹星的荣光》第十六章"@zh-cn ;
+	schema:name "《豹星的荣光》第十六章"@zh-cn ;
+	rdfs:label "《豹星的荣光》第十六章"@zh-hans ;
+	skos:prefLabel "《豹星的荣光》第十六章"@zh-hans ;
+	schema:name "《豹星的荣光》第十六章"@zh-hans ;
 	rdfs:label "《豹星的榮耀》第十六章"@zh-tw ;
 	skos:prefLabel "《豹星的榮耀》第十六章"@zh-tw ;
 	schema:name "《豹星的榮耀》第十六章"@zh-tw ;
@@ -709895,22 +709875,22 @@ wd:Q4745 rdfs:label "Leopardstar's Honor, Chapter 16"@en ;
 	skos:prefLabel "《豹星的榮耀》第十六章"@zh-hant ;
 	schema:name "《豹星的榮耀》第十六章"@zh-hant ;
 	schema:description "Chapter 16 of Leopardstar's Honor"@en,
-		"《豹星的荣耀》的第十六章"@zh-cn,
-		"《豹星的荣耀》的第十六章"@zh-hans,
+		"《豹星的荣光》的第十六章"@zh-cn,
+		"《豹星的荣光》的第十六章"@zh-hans,
 		"《豹星的榮耀》的第十六章"@zh-tw,
 		"《豹星的榮耀》的第十六章"@zh-hant ;
 	skos:altLabel "SE14-16"@en,
 		"LS-16"@en,
 		"Leopardstar's Salvation-16"@en,
-		"豹星的荣耀 16"@zh-cn,
-		"豹星的荣耀 16"@zh-hans,
+		"豹星的荣光 16"@zh-cn,
+		"豹星的荣光 16"@zh-hans,
 		"豹星的榮耀 16"@zh-tw,
 		"豹星的榮耀 16"@zh-hant .
 
 data:Q4746 a schema:Dataset ;
 	schema:about wd:Q4746 ;
-	schema:version "80947"^^xsd:integer ;
-	schema:dateModified "2021-08-27T11:19:01Z"^^xsd:dateTime ;
+	schema:version "143832"^^xsd:integer ;
+	schema:dateModified "2026-12-06T11:30:19Z"^^xsd:dateTime ;
 	wikibase:statements "2"^^xsd:integer ;
 	wikibase:sitelinks "0"^^xsd:integer ;
 	wikibase:identifiers "0"^^xsd:integer .
@@ -709937,12 +709917,12 @@ wds:Q4746-6A9AACF3-90E8-4BD5-9433-FF35AC58038F a wikibase:Statement,
 wd:Q4746 rdfs:label "Leopardstar's Honor, Chapter 17"@en ;
 	skos:prefLabel "Leopardstar's Honor, Chapter 17"@en ;
 	schema:name "Leopardstar's Honor, Chapter 17"@en ;
-	rdfs:label "《豹星的荣耀》第十七章"@zh-cn ;
-	skos:prefLabel "《豹星的荣耀》第十七章"@zh-cn ;
-	schema:name "《豹星的荣耀》第十七章"@zh-cn ;
-	rdfs:label "《豹星的荣耀》第十七章"@zh-hans ;
-	skos:prefLabel "《豹星的荣耀》第十七章"@zh-hans ;
-	schema:name "《豹星的荣耀》第十七章"@zh-hans ;
+	rdfs:label "《豹星的荣光》第十七章"@zh-cn ;
+	skos:prefLabel "《豹星的荣光》第十七章"@zh-cn ;
+	schema:name "《豹星的荣光》第十七章"@zh-cn ;
+	rdfs:label "《豹星的荣光》第十七章"@zh-hans ;
+	skos:prefLabel "《豹星的荣光》第十七章"@zh-hans ;
+	schema:name "《豹星的荣光》第十七章"@zh-hans ;
 	rdfs:label "《豹星的榮耀》第十七章"@zh-tw ;
 	skos:prefLabel "《豹星的榮耀》第十七章"@zh-tw ;
 	schema:name "《豹星的榮耀》第十七章"@zh-tw ;
@@ -709950,22 +709930,22 @@ wd:Q4746 rdfs:label "Leopardstar's Honor, Chapter 17"@en ;
 	skos:prefLabel "《豹星的榮耀》第十七章"@zh-hant ;
 	schema:name "《豹星的榮耀》第十七章"@zh-hant ;
 	schema:description "Chapter 17 of Leopardstar's Honor"@en,
-		"《豹星的荣耀》的第十七章"@zh-cn,
-		"《豹星的荣耀》的第十七章"@zh-hans,
+		"《豹星的荣光》的第十七章"@zh-cn,
+		"《豹星的荣光》的第十七章"@zh-hans,
 		"《豹星的榮耀》的第十七章"@zh-tw,
 		"《豹星的榮耀》的第十七章"@zh-hant ;
 	skos:altLabel "SE14-17"@en,
 		"LS-17"@en,
 		"Leopardstar's Salvation-17"@en,
-		"豹星的荣耀 17"@zh-cn,
-		"豹星的荣耀 17"@zh-hans,
+		"豹星的荣光 17"@zh-cn,
+		"豹星的荣光 17"@zh-hans,
 		"豹星的榮耀 17"@zh-tw,
 		"豹星的榮耀 17"@zh-hant .
 
 data:Q4747 a schema:Dataset ;
 	schema:about wd:Q4747 ;
-	schema:version "80948"^^xsd:integer ;
-	schema:dateModified "2021-08-27T11:19:06Z"^^xsd:dateTime ;
+	schema:version "143833"^^xsd:integer ;
+	schema:dateModified "2026-12-06T11:30:24Z"^^xsd:dateTime ;
 	wikibase:statements "2"^^xsd:integer ;
 	wikibase:sitelinks "0"^^xsd:integer ;
 	wikibase:identifiers "0"^^xsd:integer .
@@ -709992,12 +709972,12 @@ wds:Q4747-B9892C0D-8EB4-4AA2-837F-EDE21169B438 a wikibase:Statement,
 wd:Q4747 rdfs:label "Leopardstar's Honor, Chapter 18"@en ;
 	skos:prefLabel "Leopardstar's Honor, Chapter 18"@en ;
 	schema:name "Leopardstar's Honor, Chapter 18"@en ;
-	rdfs:label "《豹星的荣耀》第十八章"@zh-cn ;
-	skos:prefLabel "《豹星的荣耀》第十八章"@zh-cn ;
-	schema:name "《豹星的荣耀》第十八章"@zh-cn ;
-	rdfs:label "《豹星的荣耀》第十八章"@zh-hans ;
-	skos:prefLabel "《豹星的荣耀》第十八章"@zh-hans ;
-	schema:name "《豹星的荣耀》第十八章"@zh-hans ;
+	rdfs:label "《豹星的荣光》第十八章"@zh-cn ;
+	skos:prefLabel "《豹星的荣光》第十八章"@zh-cn ;
+	schema:name "《豹星的荣光》第十八章"@zh-cn ;
+	rdfs:label "《豹星的荣光》第十八章"@zh-hans ;
+	skos:prefLabel "《豹星的荣光》第十八章"@zh-hans ;
+	schema:name "《豹星的荣光》第十八章"@zh-hans ;
 	rdfs:label "《豹星的榮耀》第十八章"@zh-tw ;
 	skos:prefLabel "《豹星的榮耀》第十八章"@zh-tw ;
 	schema:name "《豹星的榮耀》第十八章"@zh-tw ;
@@ -710005,22 +709985,22 @@ wd:Q4747 rdfs:label "Leopardstar's Honor, Chapter 18"@en ;
 	skos:prefLabel "《豹星的榮耀》第十八章"@zh-hant ;
 	schema:name "《豹星的榮耀》第十八章"@zh-hant ;
 	schema:description "Chapter 18 of Leopardstar's Honor"@en,
-		"《豹星的荣耀》的第十八章"@zh-cn,
-		"《豹星的荣耀》的第十八章"@zh-hans,
+		"《豹星的荣光》的第十八章"@zh-cn,
+		"《豹星的荣光》的第十八章"@zh-hans,
 		"《豹星的榮耀》的第十八章"@zh-tw,
 		"《豹星的榮耀》的第十八章"@zh-hant ;
 	skos:altLabel "SE14-18"@en,
 		"LS-18"@en,
 		"Leopardstar's Salvation-18"@en,
-		"豹星的荣耀 18"@zh-cn,
-		"豹星的荣耀 18"@zh-hans,
+		"豹星的荣光 18"@zh-cn,
+		"豹星的荣光 18"@zh-hans,
 		"豹星的榮耀 18"@zh-tw,
 		"豹星的榮耀 18"@zh-hant .
 
 data:Q4748 a schema:Dataset ;
 	schema:about wd:Q4748 ;
-	schema:version "80949"^^xsd:integer ;
-	schema:dateModified "2021-08-27T11:19:12Z"^^xsd:dateTime ;
+	schema:version "143834"^^xsd:integer ;
+	schema:dateModified "2026-12-06T11:30:30Z"^^xsd:dateTime ;
 	wikibase:statements "2"^^xsd:integer ;
 	wikibase:sitelinks "0"^^xsd:integer ;
 	wikibase:identifiers "0"^^xsd:integer .
@@ -710047,12 +710027,12 @@ wds:Q4748-2D565136-6E12-4C86-ABCC-3D9BB106B88D a wikibase:Statement,
 wd:Q4748 rdfs:label "Leopardstar's Honor, Chapter 19"@en ;
 	skos:prefLabel "Leopardstar's Honor, Chapter 19"@en ;
 	schema:name "Leopardstar's Honor, Chapter 19"@en ;
-	rdfs:label "《豹星的荣耀》第十九章"@zh-cn ;
-	skos:prefLabel "《豹星的荣耀》第十九章"@zh-cn ;
-	schema:name "《豹星的荣耀》第十九章"@zh-cn ;
-	rdfs:label "《豹星的荣耀》第十九章"@zh-hans ;
-	skos:prefLabel "《豹星的荣耀》第十九章"@zh-hans ;
-	schema:name "《豹星的荣耀》第十九章"@zh-hans ;
+	rdfs:label "《豹星的荣光》第十九章"@zh-cn ;
+	skos:prefLabel "《豹星的荣光》第十九章"@zh-cn ;
+	schema:name "《豹星的荣光》第十九章"@zh-cn ;
+	rdfs:label "《豹星的荣光》第十九章"@zh-hans ;
+	skos:prefLabel "《豹星的荣光》第十九章"@zh-hans ;
+	schema:name "《豹星的荣光》第十九章"@zh-hans ;
 	rdfs:label "《豹星的榮耀》第十九章"@zh-tw ;
 	skos:prefLabel "《豹星的榮耀》第十九章"@zh-tw ;
 	schema:name "《豹星的榮耀》第十九章"@zh-tw ;
@@ -710060,22 +710040,22 @@ wd:Q4748 rdfs:label "Leopardstar's Honor, Chapter 19"@en ;
 	skos:prefLabel "《豹星的榮耀》第十九章"@zh-hant ;
 	schema:name "《豹星的榮耀》第十九章"@zh-hant ;
 	schema:description "Chapter 19 of Leopardstar's Honor"@en,
-		"《豹星的荣耀》的第十九章"@zh-cn,
-		"《豹星的荣耀》的第十九章"@zh-hans,
+		"《豹星的荣光》的第十九章"@zh-cn,
+		"《豹星的荣光》的第十九章"@zh-hans,
 		"《豹星的榮耀》的第十九章"@zh-tw,
 		"《豹星的榮耀》的第十九章"@zh-hant ;
 	skos:altLabel "SE14-19"@en,
 		"LS-19"@en,
 		"Leopardstar's Salvation-19"@en,
-		"豹星的荣耀 19"@zh-cn,
-		"豹星的荣耀 19"@zh-hans,
+		"豹星的荣光 19"@zh-cn,
+		"豹星的荣光 19"@zh-hans,
 		"豹星的榮耀 19"@zh-tw,
 		"豹星的榮耀 19"@zh-hant .
 
 data:Q4749 a schema:Dataset ;
 	schema:about wd:Q4749 ;
-	schema:version "80950"^^xsd:integer ;
-	schema:dateModified "2021-08-27T11:19:18Z"^^xsd:dateTime ;
+	schema:version "143835"^^xsd:integer ;
+	schema:dateModified "2026-12-06T11:30:33Z"^^xsd:dateTime ;
 	wikibase:statements "2"^^xsd:integer ;
 	wikibase:sitelinks "0"^^xsd:integer ;
 	wikibase:identifiers "0"^^xsd:integer .
@@ -710102,12 +710082,12 @@ wds:Q4749-8A323433-DAE9-4EEF-A5A4-D3D18255E718 a wikibase:Statement,
 wd:Q4749 rdfs:label "Leopardstar's Honor, Chapter 20"@en ;
 	skos:prefLabel "Leopardstar's Honor, Chapter 20"@en ;
 	schema:name "Leopardstar's Honor, Chapter 20"@en ;
-	rdfs:label "《豹星的荣耀》第二十章"@zh-cn ;
-	skos:prefLabel "《豹星的荣耀》第二十章"@zh-cn ;
-	schema:name "《豹星的荣耀》第二十章"@zh-cn ;
-	rdfs:label "《豹星的荣耀》第二十章"@zh-hans ;
-	skos:prefLabel "《豹星的荣耀》第二十章"@zh-hans ;
-	schema:name "《豹星的荣耀》第二十章"@zh-hans ;
+	rdfs:label "《豹星的荣光》第二十章"@zh-cn ;
+	skos:prefLabel "《豹星的荣光》第二十章"@zh-cn ;
+	schema:name "《豹星的荣光》第二十章"@zh-cn ;
+	rdfs:label "《豹星的荣光》第二十章"@zh-hans ;
+	skos:prefLabel "《豹星的荣光》第二十章"@zh-hans ;
+	schema:name "《豹星的荣光》第二十章"@zh-hans ;
 	rdfs:label "《豹星的榮耀》第二十章"@zh-tw ;
 	skos:prefLabel "《豹星的榮耀》第二十章"@zh-tw ;
 	schema:name "《豹星的榮耀》第二十章"@zh-tw ;
@@ -710115,22 +710095,22 @@ wd:Q4749 rdfs:label "Leopardstar's Honor, Chapter 20"@en ;
 	skos:prefLabel "《豹星的榮耀》第二十章"@zh-hant ;
 	schema:name "《豹星的榮耀》第二十章"@zh-hant ;
 	schema:description "Chapter 20 of Leopardstar's Honor"@en,
-		"《豹星的荣耀》的第二十章"@zh-cn,
-		"《豹星的荣耀》的第二十章"@zh-hans,
+		"《豹星的荣光》的第二十章"@zh-cn,
+		"《豹星的荣光》的第二十章"@zh-hans,
 		"《豹星的榮耀》的第二十章"@zh-tw,
 		"《豹星的榮耀》的第二十章"@zh-hant ;
 	skos:altLabel "SE14-20"@en,
 		"LS-20"@en,
 		"Leopardstar's Salvation-20"@en,
-		"豹星的荣耀 20"@zh-cn,
-		"豹星的荣耀 20"@zh-hans,
+		"豹星的荣光 20"@zh-cn,
+		"豹星的荣光 20"@zh-hans,
 		"豹星的榮耀 20"@zh-tw,
 		"豹星的榮耀 20"@zh-hant .
 
 data:Q4750 a schema:Dataset ;
 	schema:about wd:Q4750 ;
-	schema:version "80951"^^xsd:integer ;
-	schema:dateModified "2021-08-27T11:19:24Z"^^xsd:dateTime ;
+	schema:version "143859"^^xsd:integer ;
+	schema:dateModified "2026-12-06T11:32:00Z"^^xsd:dateTime ;
 	wikibase:statements "2"^^xsd:integer ;
 	wikibase:sitelinks "0"^^xsd:integer ;
 	wikibase:identifiers "0"^^xsd:integer .
@@ -710157,12 +710137,12 @@ wds:Q4750-F3468487-5D39-4F0E-AC76-7172DF9644C5 a wikibase:Statement,
 wd:Q4750 rdfs:label "Leopardstar's Honor, Chapter 21"@en ;
 	skos:prefLabel "Leopardstar's Honor, Chapter 21"@en ;
 	schema:name "Leopardstar's Honor, Chapter 21"@en ;
-	rdfs:label "《豹星的荣耀》第二十一章"@zh-cn ;
-	skos:prefLabel "《豹星的荣耀》第二十一章"@zh-cn ;
-	schema:name "《豹星的荣耀》第二十一章"@zh-cn ;
-	rdfs:label "《豹星的荣耀》第二十一章"@zh-hans ;
-	skos:prefLabel "《豹星的荣耀》第二十一章"@zh-hans ;
-	schema:name "《豹星的荣耀》第二十一章"@zh-hans ;
+	rdfs:label "《豹星的荣光》第二十一章"@zh-cn ;
+	skos:prefLabel "《豹星的荣光》第二十一章"@zh-cn ;
+	schema:name "《豹星的荣光》第二十一章"@zh-cn ;
+	rdfs:label "《豹星的荣光》第二十一章"@zh-hans ;
+	skos:prefLabel "《豹星的荣光》第二十一章"@zh-hans ;
+	schema:name "《豹星的荣光》第二十一章"@zh-hans ;
 	rdfs:label "《豹星的榮耀》第二十一章"@zh-tw ;
 	skos:prefLabel "《豹星的榮耀》第二十一章"@zh-tw ;
 	schema:name "《豹星的榮耀》第二十一章"@zh-tw ;
@@ -710170,22 +710150,22 @@ wd:Q4750 rdfs:label "Leopardstar's Honor, Chapter 21"@en ;
 	skos:prefLabel "《豹星的榮耀》第二十一章"@zh-hant ;
 	schema:name "《豹星的榮耀》第二十一章"@zh-hant ;
 	schema:description "Chapter 21 of Leopardstar's Honor"@en,
-		"《豹星的荣耀》的第二十一章"@zh-cn,
-		"《豹星的荣耀》的第二十一章"@zh-hans,
+		"《豹星的荣光》的第二十一章"@zh-cn,
+		"《豹星的荣光》的第二十一章"@zh-hans,
 		"《豹星的榮耀》的第二十一章"@zh-tw,
 		"《豹星的榮耀》的第二十一章"@zh-hant ;
 	skos:altLabel "SE14-21"@en,
 		"LS-21"@en,
 		"Leopardstar's Salvation-21"@en,
-		"豹星的荣耀 21"@zh-cn,
-		"豹星的荣耀 21"@zh-hans,
+		"豹星的荣光 21"@zh-cn,
+		"豹星的荣光 21"@zh-hans,
 		"豹星的榮耀 21"@zh-tw,
 		"豹星的榮耀 21"@zh-hant .
 
 data:Q4751 a schema:Dataset ;
 	schema:about wd:Q4751 ;
-	schema:version "80952"^^xsd:integer ;
-	schema:dateModified "2021-08-27T11:19:29Z"^^xsd:dateTime ;
+	schema:version "143858"^^xsd:integer ;
+	schema:dateModified "2026-12-06T11:31:57Z"^^xsd:dateTime ;
 	wikibase:statements "2"^^xsd:integer ;
 	wikibase:sitelinks "0"^^xsd:integer ;
 	wikibase:identifiers "0"^^xsd:integer .
@@ -710212,12 +710192,12 @@ wds:Q4751-756E90F6-83A5-48F4-BAEE-BA333EB4F56D a wikibase:Statement,
 wd:Q4751 rdfs:label "Leopardstar's Honor, Chapter 22"@en ;
 	skos:prefLabel "Leopardstar's Honor, Chapter 22"@en ;
 	schema:name "Leopardstar's Honor, Chapter 22"@en ;
-	rdfs:label "《豹星的荣耀》第二十二章"@zh-cn ;
-	skos:prefLabel "《豹星的荣耀》第二十二章"@zh-cn ;
-	schema:name "《豹星的荣耀》第二十二章"@zh-cn ;
-	rdfs:label "《豹星的荣耀》第二十二章"@zh-hans ;
-	skos:prefLabel "《豹星的荣耀》第二十二章"@zh-hans ;
-	schema:name "《豹星的荣耀》第二十二章"@zh-hans ;
+	rdfs:label "《豹星的荣光》第二十二章"@zh-cn ;
+	skos:prefLabel "《豹星的荣光》第二十二章"@zh-cn ;
+	schema:name "《豹星的荣光》第二十二章"@zh-cn ;
+	rdfs:label "《豹星的荣光》第二十二章"@zh-hans ;
+	skos:prefLabel "《豹星的荣光》第二十二章"@zh-hans ;
+	schema:name "《豹星的荣光》第二十二章"@zh-hans ;
 	rdfs:label "《豹星的榮耀》第二十二章"@zh-tw ;
 	skos:prefLabel "《豹星的榮耀》第二十二章"@zh-tw ;
 	schema:name "《豹星的榮耀》第二十二章"@zh-tw ;
@@ -710225,22 +710205,22 @@ wd:Q4751 rdfs:label "Leopardstar's Honor, Chapter 22"@en ;
 	skos:prefLabel "《豹星的榮耀》第二十二章"@zh-hant ;
 	schema:name "《豹星的榮耀》第二十二章"@zh-hant ;
 	schema:description "Chapter 22 of Leopardstar's Honor"@en,
-		"《豹星的荣耀》的第二十二章"@zh-cn,
-		"《豹星的荣耀》的第二十二章"@zh-hans,
+		"《豹星的荣光》的第二十二章"@zh-cn,
+		"《豹星的荣光》的第二十二章"@zh-hans,
 		"《豹星的榮耀》的第二十二章"@zh-tw,
 		"《豹星的榮耀》的第二十二章"@zh-hant ;
 	skos:altLabel "SE14-22"@en,
 		"LS-22"@en,
 		"Leopardstar's Salvation-22"@en,
-		"豹星的荣耀 22"@zh-cn,
-		"豹星的荣耀 22"@zh-hans,
+		"豹星的荣光 22"@zh-cn,
+		"豹星的荣光 22"@zh-hans,
 		"豹星的榮耀 22"@zh-tw,
 		"豹星的榮耀 22"@zh-hant .
 
 data:Q4752 a schema:Dataset ;
 	schema:about wd:Q4752 ;
-	schema:version "80953"^^xsd:integer ;
-	schema:dateModified "2021-08-27T11:19:35Z"^^xsd:dateTime ;
+	schema:version "143857"^^xsd:integer ;
+	schema:dateModified "2026-12-06T11:31:54Z"^^xsd:dateTime ;
 	wikibase:statements "2"^^xsd:integer ;
 	wikibase:sitelinks "0"^^xsd:integer ;
 	wikibase:identifiers "0"^^xsd:integer .
@@ -710267,12 +710247,12 @@ wds:Q4752-5F6DCC73-A6A2-48D9-BFE8-F1681A6CAB2D a wikibase:Statement,
 wd:Q4752 rdfs:label "Leopardstar's Honor, Chapter 23"@en ;
 	skos:prefLabel "Leopardstar's Honor, Chapter 23"@en ;
 	schema:name "Leopardstar's Honor, Chapter 23"@en ;
-	rdfs:label "《豹星的荣耀》第二十三章"@zh-cn ;
-	skos:prefLabel "《豹星的荣耀》第二十三章"@zh-cn ;
-	schema:name "《豹星的荣耀》第二十三章"@zh-cn ;
-	rdfs:label "《豹星的荣耀》第二十三章"@zh-hans ;
-	skos:prefLabel "《豹星的荣耀》第二十三章"@zh-hans ;
-	schema:name "《豹星的荣耀》第二十三章"@zh-hans ;
+	rdfs:label "《豹星的荣光》第二十三章"@zh-cn ;
+	skos:prefLabel "《豹星的荣光》第二十三章"@zh-cn ;
+	schema:name "《豹星的荣光》第二十三章"@zh-cn ;
+	rdfs:label "《豹星的荣光》第二十三章"@zh-hans ;
+	skos:prefLabel "《豹星的荣光》第二十三章"@zh-hans ;
+	schema:name "《豹星的荣光》第二十三章"@zh-hans ;
 	rdfs:label "《豹星的榮耀》第二十三章"@zh-tw ;
 	skos:prefLabel "《豹星的榮耀》第二十三章"@zh-tw ;
 	schema:name "《豹星的榮耀》第二十三章"@zh-tw ;
@@ -710280,22 +710260,22 @@ wd:Q4752 rdfs:label "Leopardstar's Honor, Chapter 23"@en ;
 	skos:prefLabel "《豹星的榮耀》第二十三章"@zh-hant ;
 	schema:name "《豹星的榮耀》第二十三章"@zh-hant ;
 	schema:description "Chapter 23 of Leopardstar's Honor"@en,
-		"《豹星的荣耀》的第二十三章"@zh-cn,
-		"《豹星的荣耀》的第二十三章"@zh-hans,
+		"《豹星的荣光》的第二十三章"@zh-cn,
+		"《豹星的荣光》的第二十三章"@zh-hans,
 		"《豹星的榮耀》的第二十三章"@zh-tw,
 		"《豹星的榮耀》的第二十三章"@zh-hant ;
 	skos:altLabel "SE14-23"@en,
 		"LS-23"@en,
 		"Leopardstar's Salvation-23"@en,
-		"豹星的荣耀 23"@zh-cn,
-		"豹星的荣耀 23"@zh-hans,
+		"豹星的荣光 23"@zh-cn,
+		"豹星的荣光 23"@zh-hans,
 		"豹星的榮耀 23"@zh-tw,
 		"豹星的榮耀 23"@zh-hant .
 
 data:Q4753 a schema:Dataset ;
 	schema:about wd:Q4753 ;
-	schema:version "80954"^^xsd:integer ;
-	schema:dateModified "2021-08-27T11:19:41Z"^^xsd:dateTime ;
+	schema:version "143856"^^xsd:integer ;
+	schema:dateModified "2026-12-06T11:31:51Z"^^xsd:dateTime ;
 	wikibase:statements "2"^^xsd:integer ;
 	wikibase:sitelinks "0"^^xsd:integer ;
 	wikibase:identifiers "0"^^xsd:integer .
@@ -710322,12 +710302,12 @@ wds:Q4753-0036FCB0-13BE-4F5B-A06F-BFFACCD3A329 a wikibase:Statement,
 wd:Q4753 rdfs:label "Leopardstar's Honor, Chapter 24"@en ;
 	skos:prefLabel "Leopardstar's Honor, Chapter 24"@en ;
 	schema:name "Leopardstar's Honor, Chapter 24"@en ;
-	rdfs:label "《豹星的荣耀》第二十四章"@zh-cn ;
-	skos:prefLabel "《豹星的荣耀》第二十四章"@zh-cn ;
-	schema:name "《豹星的荣耀》第二十四章"@zh-cn ;
-	rdfs:label "《豹星的荣耀》第二十四章"@zh-hans ;
-	skos:prefLabel "《豹星的荣耀》第二十四章"@zh-hans ;
-	schema:name "《豹星的荣耀》第二十四章"@zh-hans ;
+	rdfs:label "《豹星的荣光》第二十四章"@zh-cn ;
+	skos:prefLabel "《豹星的荣光》第二十四章"@zh-cn ;
+	schema:name "《豹星的荣光》第二十四章"@zh-cn ;
+	rdfs:label "《豹星的荣光》第二十四章"@zh-hans ;
+	skos:prefLabel "《豹星的荣光》第二十四章"@zh-hans ;
+	schema:name "《豹星的荣光》第二十四章"@zh-hans ;
 	rdfs:label "《豹星的榮耀》第二十四章"@zh-tw ;
 	skos:prefLabel "《豹星的榮耀》第二十四章"@zh-tw ;
 	schema:name "《豹星的榮耀》第二十四章"@zh-tw ;
@@ -710335,22 +710315,22 @@ wd:Q4753 rdfs:label "Leopardstar's Honor, Chapter 24"@en ;
 	skos:prefLabel "《豹星的榮耀》第二十四章"@zh-hant ;
 	schema:name "《豹星的榮耀》第二十四章"@zh-hant ;
 	schema:description "Chapter 24 of Leopardstar's Honor"@en,
-		"《豹星的荣耀》的第二十四章"@zh-cn,
-		"《豹星的荣耀》的第二十四章"@zh-hans,
+		"《豹星的荣光》的第二十四章"@zh-cn,
+		"《豹星的荣光》的第二十四章"@zh-hans,
 		"《豹星的榮耀》的第二十四章"@zh-tw,
 		"《豹星的榮耀》的第二十四章"@zh-hant ;
 	skos:altLabel "SE14-24"@en,
 		"LS-24"@en,
 		"Leopardstar's Salvation-24"@en,
-		"豹星的荣耀 24"@zh-cn,
-		"豹星的荣耀 24"@zh-hans,
+		"豹星的荣光 24"@zh-cn,
+		"豹星的荣光 24"@zh-hans,
 		"豹星的榮耀 24"@zh-tw,
 		"豹星的榮耀 24"@zh-hant .
 
 data:Q4754 a schema:Dataset ;
 	schema:about wd:Q4754 ;
-	schema:version "80955"^^xsd:integer ;
-	schema:dateModified "2021-08-27T11:19:47Z"^^xsd:dateTime ;
+	schema:version "143855"^^xsd:integer ;
+	schema:dateModified "2026-12-06T11:31:48Z"^^xsd:dateTime ;
 	wikibase:statements "2"^^xsd:integer ;
 	wikibase:sitelinks "0"^^xsd:integer ;
 	wikibase:identifiers "0"^^xsd:integer .
@@ -710377,12 +710357,12 @@ wds:Q4754-6B16E0AC-E6A9-45DD-A4B8-3239E5C86B47 a wikibase:Statement,
 wd:Q4754 rdfs:label "Leopardstar's Honor, Chapter 25"@en ;
 	skos:prefLabel "Leopardstar's Honor, Chapter 25"@en ;
 	schema:name "Leopardstar's Honor, Chapter 25"@en ;
-	rdfs:label "《豹星的荣耀》第二十五章"@zh-cn ;
-	skos:prefLabel "《豹星的荣耀》第二十五章"@zh-cn ;
-	schema:name "《豹星的荣耀》第二十五章"@zh-cn ;
-	rdfs:label "《豹星的荣耀》第二十五章"@zh-hans ;
-	skos:prefLabel "《豹星的荣耀》第二十五章"@zh-hans ;
-	schema:name "《豹星的荣耀》第二十五章"@zh-hans ;
+	rdfs:label "《豹星的荣光》第二十五章"@zh-cn ;
+	skos:prefLabel "《豹星的荣光》第二十五章"@zh-cn ;
+	schema:name "《豹星的荣光》第二十五章"@zh-cn ;
+	rdfs:label "《豹星的荣光》第二十五章"@zh-hans ;
+	skos:prefLabel "《豹星的荣光》第二十五章"@zh-hans ;
+	schema:name "《豹星的荣光》第二十五章"@zh-hans ;
 	rdfs:label "《豹星的榮耀》第二十五章"@zh-tw ;
 	skos:prefLabel "《豹星的榮耀》第二十五章"@zh-tw ;
 	schema:name "《豹星的榮耀》第二十五章"@zh-tw ;
@@ -710390,22 +710370,22 @@ wd:Q4754 rdfs:label "Leopardstar's Honor, Chapter 25"@en ;
 	skos:prefLabel "《豹星的榮耀》第二十五章"@zh-hant ;
 	schema:name "《豹星的榮耀》第二十五章"@zh-hant ;
 	schema:description "Chapter 25 of Leopardstar's Honor"@en,
-		"《豹星的荣耀》的第二十五章"@zh-cn,
-		"《豹星的荣耀》的第二十五章"@zh-hans,
+		"《豹星的荣光》的第二十五章"@zh-cn,
+		"《豹星的荣光》的第二十五章"@zh-hans,
 		"《豹星的榮耀》的第二十五章"@zh-tw,
 		"《豹星的榮耀》的第二十五章"@zh-hant ;
 	skos:altLabel "SE14-25"@en,
 		"LS-25"@en,
 		"Leopardstar's Salvation-25"@en,
-		"豹星的荣耀 25"@zh-cn,
-		"豹星的荣耀 25"@zh-hans,
+		"豹星的荣光 25"@zh-cn,
+		"豹星的荣光 25"@zh-hans,
 		"豹星的榮耀 25"@zh-tw,
 		"豹星的榮耀 25"@zh-hant .
 
 data:Q4755 a schema:Dataset ;
 	schema:about wd:Q4755 ;
-	schema:version "80956"^^xsd:integer ;
-	schema:dateModified "2021-08-27T11:19:53Z"^^xsd:dateTime ;
+	schema:version "143854"^^xsd:integer ;
+	schema:dateModified "2026-12-06T11:31:41Z"^^xsd:dateTime ;
 	wikibase:statements "2"^^xsd:integer ;
 	wikibase:sitelinks "0"^^xsd:integer ;
 	wikibase:identifiers "0"^^xsd:integer .
@@ -710432,12 +710412,12 @@ wds:Q4755-26A29C14-E9A8-4E1C-89A7-ABFFA1ABD1A6 a wikibase:Statement,
 wd:Q4755 rdfs:label "Leopardstar's Honor, Chapter 26"@en ;
 	skos:prefLabel "Leopardstar's Honor, Chapter 26"@en ;
 	schema:name "Leopardstar's Honor, Chapter 26"@en ;
-	rdfs:label "《豹星的荣耀》第二十六章"@zh-cn ;
-	skos:prefLabel "《豹星的荣耀》第二十六章"@zh-cn ;
-	schema:name "《豹星的荣耀》第二十六章"@zh-cn ;
-	rdfs:label "《豹星的荣耀》第二十六章"@zh-hans ;
-	skos:prefLabel "《豹星的荣耀》第二十六章"@zh-hans ;
-	schema:name "《豹星的荣耀》第二十六章"@zh-hans ;
+	rdfs:label "《豹星的荣光》第二十六章"@zh-cn ;
+	skos:prefLabel "《豹星的荣光》第二十六章"@zh-cn ;
+	schema:name "《豹星的荣光》第二十六章"@zh-cn ;
+	rdfs:label "《豹星的荣光》第二十六章"@zh-hans ;
+	skos:prefLabel "《豹星的荣光》第二十六章"@zh-hans ;
+	schema:name "《豹星的荣光》第二十六章"@zh-hans ;
 	rdfs:label "《豹星的榮耀》第二十六章"@zh-tw ;
 	skos:prefLabel "《豹星的榮耀》第二十六章"@zh-tw ;
 	schema:name "《豹星的榮耀》第二十六章"@zh-tw ;
@@ -710445,22 +710425,22 @@ wd:Q4755 rdfs:label "Leopardstar's Honor, Chapter 26"@en ;
 	skos:prefLabel "《豹星的榮耀》第二十六章"@zh-hant ;
 	schema:name "《豹星的榮耀》第二十六章"@zh-hant ;
 	schema:description "Chapter 26 of Leopardstar's Honor"@en,
-		"《豹星的荣耀》的第二十六章"@zh-cn,
-		"《豹星的荣耀》的第二十六章"@zh-hans,
+		"《豹星的荣光》的第二十六章"@zh-cn,
+		"《豹星的荣光》的第二十六章"@zh-hans,
 		"《豹星的榮耀》的第二十六章"@zh-tw,
 		"《豹星的榮耀》的第二十六章"@zh-hant ;
 	skos:altLabel "SE14-26"@en,
 		"LS-26"@en,
 		"Leopardstar's Salvation-26"@en,
-		"豹星的荣耀 26"@zh-cn,
-		"豹星的荣耀 26"@zh-hans,
+		"豹星的荣光 26"@zh-cn,
+		"豹星的荣光 26"@zh-hans,
 		"豹星的榮耀 26"@zh-tw,
 		"豹星的榮耀 26"@zh-hant .
 
 data:Q4756 a schema:Dataset ;
 	schema:about wd:Q4756 ;
-	schema:version "80957"^^xsd:integer ;
-	schema:dateModified "2021-08-27T11:19:58Z"^^xsd:dateTime ;
+	schema:version "143853"^^xsd:integer ;
+	schema:dateModified "2026-12-06T11:31:39Z"^^xsd:dateTime ;
 	wikibase:statements "2"^^xsd:integer ;
 	wikibase:sitelinks "0"^^xsd:integer ;
 	wikibase:identifiers "0"^^xsd:integer .
@@ -710487,12 +710467,12 @@ wds:Q4756-E3D42A18-2E08-4FEC-9BB0-84876C4A6DA9 a wikibase:Statement,
 wd:Q4756 rdfs:label "Leopardstar's Honor, Chapter 27"@en ;
 	skos:prefLabel "Leopardstar's Honor, Chapter 27"@en ;
 	schema:name "Leopardstar's Honor, Chapter 27"@en ;
-	rdfs:label "《豹星的荣耀》第二十七章"@zh-cn ;
-	skos:prefLabel "《豹星的荣耀》第二十七章"@zh-cn ;
-	schema:name "《豹星的荣耀》第二十七章"@zh-cn ;
-	rdfs:label "《豹星的荣耀》第二十七章"@zh-hans ;
-	skos:prefLabel "《豹星的荣耀》第二十七章"@zh-hans ;
-	schema:name "《豹星的荣耀》第二十七章"@zh-hans ;
+	rdfs:label "《豹星的荣光》第二十七章"@zh-cn ;
+	skos:prefLabel "《豹星的荣光》第二十七章"@zh-cn ;
+	schema:name "《豹星的荣光》第二十七章"@zh-cn ;
+	rdfs:label "《豹星的荣光》第二十七章"@zh-hans ;
+	skos:prefLabel "《豹星的荣光》第二十七章"@zh-hans ;
+	schema:name "《豹星的荣光》第二十七章"@zh-hans ;
 	rdfs:label "《豹星的榮耀》第二十七章"@zh-tw ;
 	skos:prefLabel "《豹星的榮耀》第二十七章"@zh-tw ;
 	schema:name "《豹星的榮耀》第二十七章"@zh-tw ;
@@ -710500,22 +710480,22 @@ wd:Q4756 rdfs:label "Leopardstar's Honor, Chapter 27"@en ;
 	skos:prefLabel "《豹星的榮耀》第二十七章"@zh-hant ;
 	schema:name "《豹星的榮耀》第二十七章"@zh-hant ;
 	schema:description "Chapter 27 of Leopardstar's Honor"@en,
-		"《豹星的荣耀》的第二十七章"@zh-cn,
-		"《豹星的荣耀》的第二十七章"@zh-hans,
+		"《豹星的荣光》的第二十七章"@zh-cn,
+		"《豹星的荣光》的第二十七章"@zh-hans,
 		"《豹星的榮耀》的第二十七章"@zh-tw,
 		"《豹星的榮耀》的第二十七章"@zh-hant ;
 	skos:altLabel "SE14-27"@en,
 		"LS-27"@en,
 		"Leopardstar's Salvation-27"@en,
-		"豹星的荣耀 27"@zh-cn,
-		"豹星的荣耀 27"@zh-hans,
+		"豹星的荣光 27"@zh-cn,
+		"豹星的荣光 27"@zh-hans,
 		"豹星的榮耀 27"@zh-tw,
 		"豹星的榮耀 27"@zh-hant .
 
 data:Q4757 a schema:Dataset ;
 	schema:about wd:Q4757 ;
-	schema:version "80958"^^xsd:integer ;
-	schema:dateModified "2021-08-27T11:20:04Z"^^xsd:dateTime ;
+	schema:version "143852"^^xsd:integer ;
+	schema:dateModified "2026-12-06T11:31:35Z"^^xsd:dateTime ;
 	wikibase:statements "2"^^xsd:integer ;
 	wikibase:sitelinks "0"^^xsd:integer ;
 	wikibase:identifiers "0"^^xsd:integer .
@@ -710542,12 +710522,12 @@ wds:Q4757-AFCEE574-12C9-4E6F-9503-B55E800EF84E a wikibase:Statement,
 wd:Q4757 rdfs:label "Leopardstar's Honor, Chapter 28"@en ;
 	skos:prefLabel "Leopardstar's Honor, Chapter 28"@en ;
 	schema:name "Leopardstar's Honor, Chapter 28"@en ;
-	rdfs:label "《豹星的荣耀》第二十八章"@zh-cn ;
-	skos:prefLabel "《豹星的荣耀》第二十八章"@zh-cn ;
-	schema:name "《豹星的荣耀》第二十八章"@zh-cn ;
-	rdfs:label "《豹星的荣耀》第二十八章"@zh-hans ;
-	skos:prefLabel "《豹星的荣耀》第二十八章"@zh-hans ;
-	schema:name "《豹星的荣耀》第二十八章"@zh-hans ;
+	rdfs:label "《豹星的荣光》第二十八章"@zh-cn ;
+	skos:prefLabel "《豹星的荣光》第二十八章"@zh-cn ;
+	schema:name "《豹星的荣光》第二十八章"@zh-cn ;
+	rdfs:label "《豹星的荣光》第二十八章"@zh-hans ;
+	skos:prefLabel "《豹星的荣光》第二十八章"@zh-hans ;
+	schema:name "《豹星的荣光》第二十八章"@zh-hans ;
 	rdfs:label "《豹星的榮耀》第二十八章"@zh-tw ;
 	skos:prefLabel "《豹星的榮耀》第二十八章"@zh-tw ;
 	schema:name "《豹星的榮耀》第二十八章"@zh-tw ;
@@ -710555,22 +710535,22 @@ wd:Q4757 rdfs:label "Leopardstar's Honor, Chapter 28"@en ;
 	skos:prefLabel "《豹星的榮耀》第二十八章"@zh-hant ;
 	schema:name "《豹星的榮耀》第二十八章"@zh-hant ;
 	schema:description "Chapter 28 of Leopardstar's Honor"@en,
-		"《豹星的荣耀》的第二十八章"@zh-cn,
-		"《豹星的荣耀》的第二十八章"@zh-hans,
+		"《豹星的荣光》的第二十八章"@zh-cn,
+		"《豹星的荣光》的第二十八章"@zh-hans,
 		"《豹星的榮耀》的第二十八章"@zh-tw,
 		"《豹星的榮耀》的第二十八章"@zh-hant ;
 	skos:altLabel "SE14-28"@en,
 		"LS-28"@en,
 		"Leopardstar's Salvation-28"@en,
-		"豹星的荣耀 28"@zh-cn,
-		"豹星的荣耀 28"@zh-hans,
+		"豹星的荣光 28"@zh-cn,
+		"豹星的荣光 28"@zh-hans,
 		"豹星的榮耀 28"@zh-tw,
 		"豹星的榮耀 28"@zh-hant .
 
 data:Q4758 a schema:Dataset ;
 	schema:about wd:Q4758 ;
-	schema:version "80959"^^xsd:integer ;
-	schema:dateModified "2021-08-27T11:20:10Z"^^xsd:dateTime ;
+	schema:version "143861"^^xsd:integer ;
+	schema:dateModified "2026-12-06T11:32:07Z"^^xsd:dateTime ;
 	wikibase:statements "2"^^xsd:integer ;
 	wikibase:sitelinks "0"^^xsd:integer ;
 	wikibase:identifiers "0"^^xsd:integer .
@@ -710597,12 +710577,12 @@ wds:Q4758-5418D40A-59FE-4D63-89EB-2CAB1018EEB7 a wikibase:Statement,
 wd:Q4758 rdfs:label "Leopardstar's Honor, Chapter 29"@en ;
 	skos:prefLabel "Leopardstar's Honor, Chapter 29"@en ;
 	schema:name "Leopardstar's Honor, Chapter 29"@en ;
-	rdfs:label "《豹星的荣耀》第二十九章"@zh-cn ;
-	skos:prefLabel "《豹星的荣耀》第二十九章"@zh-cn ;
-	schema:name "《豹星的荣耀》第二十九章"@zh-cn ;
-	rdfs:label "《豹星的荣耀》第二十九章"@zh-hans ;
-	skos:prefLabel "《豹星的荣耀》第二十九章"@zh-hans ;
-	schema:name "《豹星的荣耀》第二十九章"@zh-hans ;
+	rdfs:label "《豹星的荣光》第二十九章"@zh-cn ;
+	skos:prefLabel "《豹星的荣光》第二十九章"@zh-cn ;
+	schema:name "《豹星的荣光》第二十九章"@zh-cn ;
+	rdfs:label "《豹星的荣光》第二十九章"@zh-hans ;
+	skos:prefLabel "《豹星的荣光》第二十九章"@zh-hans ;
+	schema:name "《豹星的荣光》第二十九章"@zh-hans ;
 	rdfs:label "《豹星的榮耀》第二十九章"@zh-tw ;
 	skos:prefLabel "《豹星的榮耀》第二十九章"@zh-tw ;
 	schema:name "《豹星的榮耀》第二十九章"@zh-tw ;
@@ -710610,22 +710590,22 @@ wd:Q4758 rdfs:label "Leopardstar's Honor, Chapter 29"@en ;
 	skos:prefLabel "《豹星的榮耀》第二十九章"@zh-hant ;
 	schema:name "《豹星的榮耀》第二十九章"@zh-hant ;
 	schema:description "Chapter 29 of Leopardstar's Honor"@en,
-		"《豹星的荣耀》的第二十九章"@zh-cn,
-		"《豹星的荣耀》的第二十九章"@zh-hans,
+		"《豹星的荣光》的第二十九章"@zh-cn,
+		"《豹星的荣光》的第二十九章"@zh-hans,
 		"《豹星的榮耀》的第二十九章"@zh-tw,
 		"《豹星的榮耀》的第二十九章"@zh-hant ;
 	skos:altLabel "SE14-29"@en,
 		"LS-29"@en,
 		"Leopardstar's Salvation-29"@en,
-		"豹星的荣耀 29"@zh-cn,
-		"豹星的荣耀 29"@zh-hans,
+		"豹星的荣光 29"@zh-cn,
+		"豹星的荣光 29"@zh-hans,
 		"豹星的榮耀 29"@zh-tw,
 		"豹星的榮耀 29"@zh-hant .
 
 data:Q4759 a schema:Dataset ;
 	schema:about wd:Q4759 ;
-	schema:version "80960"^^xsd:integer ;
-	schema:dateModified "2021-08-27T11:20:16Z"^^xsd:dateTime ;
+	schema:version "143860"^^xsd:integer ;
+	schema:dateModified "2026-12-06T11:32:04Z"^^xsd:dateTime ;
 	wikibase:statements "2"^^xsd:integer ;
 	wikibase:sitelinks "0"^^xsd:integer ;
 	wikibase:identifiers "0"^^xsd:integer .
@@ -710652,12 +710632,12 @@ wds:Q4759-042D4AC0-4926-46DE-BFBC-076B2E30FDF8 a wikibase:Statement,
 wd:Q4759 rdfs:label "Leopardstar's Honor, Chapter 30"@en ;
 	skos:prefLabel "Leopardstar's Honor, Chapter 30"@en ;
 	schema:name "Leopardstar's Honor, Chapter 30"@en ;
-	rdfs:label "《豹星的荣耀》第三十章"@zh-cn ;
-	skos:prefLabel "《豹星的荣耀》第三十章"@zh-cn ;
-	schema:name "《豹星的荣耀》第三十章"@zh-cn ;
-	rdfs:label "《豹星的荣耀》第三十章"@zh-hans ;
-	skos:prefLabel "《豹星的荣耀》第三十章"@zh-hans ;
-	schema:name "《豹星的荣耀》第三十章"@zh-hans ;
+	rdfs:label "《豹星的荣光》第三十章"@zh-cn ;
+	skos:prefLabel "《豹星的荣光》第三十章"@zh-cn ;
+	schema:name "《豹星的荣光》第三十章"@zh-cn ;
+	rdfs:label "《豹星的荣光》第三十章"@zh-hans ;
+	skos:prefLabel "《豹星的荣光》第三十章"@zh-hans ;
+	schema:name "《豹星的荣光》第三十章"@zh-hans ;
 	rdfs:label "《豹星的榮耀》第三十章"@zh-tw ;
 	skos:prefLabel "《豹星的榮耀》第三十章"@zh-tw ;
 	schema:name "《豹星的榮耀》第三十章"@zh-tw ;
@@ -710665,22 +710645,22 @@ wd:Q4759 rdfs:label "Leopardstar's Honor, Chapter 30"@en ;
 	skos:prefLabel "《豹星的榮耀》第三十章"@zh-hant ;
 	schema:name "《豹星的榮耀》第三十章"@zh-hant ;
 	schema:description "Chapter 30 of Leopardstar's Honor"@en,
-		"《豹星的荣耀》的第三十章"@zh-cn,
-		"《豹星的荣耀》的第三十章"@zh-hans,
+		"《豹星的荣光》的第三十章"@zh-cn,
+		"《豹星的荣光》的第三十章"@zh-hans,
 		"《豹星的榮耀》的第三十章"@zh-tw,
 		"《豹星的榮耀》的第三十章"@zh-hant ;
 	skos:altLabel "SE14-30"@en,
 		"LS-30"@en,
 		"Leopardstar's Salvation-30"@en,
-		"豹星的荣耀 30"@zh-cn,
-		"豹星的荣耀 30"@zh-hans,
+		"豹星的荣光 30"@zh-cn,
+		"豹星的荣光 30"@zh-hans,
 		"豹星的榮耀 30"@zh-tw,
 		"豹星的榮耀 30"@zh-hant .
 
 data:Q4760 a schema:Dataset ;
 	schema:about wd:Q4760 ;
-	schema:version "80961"^^xsd:integer ;
-	schema:dateModified "2021-08-27T11:20:21Z"^^xsd:dateTime ;
+	schema:version "143836"^^xsd:integer ;
+	schema:dateModified "2026-12-06T11:30:36Z"^^xsd:dateTime ;
 	wikibase:statements "2"^^xsd:integer ;
 	wikibase:sitelinks "0"^^xsd:integer ;
 	wikibase:identifiers "0"^^xsd:integer .
@@ -710707,12 +710687,12 @@ wds:Q4760-BFF495BE-4890-4A6E-B1C3-D02A8E598C27 a wikibase:Statement,
 wd:Q4760 rdfs:label "Leopardstar's Honor, Chapter 31"@en ;
 	skos:prefLabel "Leopardstar's Honor, Chapter 31"@en ;
 	schema:name "Leopardstar's Honor, Chapter 31"@en ;
-	rdfs:label "《豹星的荣耀》第三十一章"@zh-cn ;
-	skos:prefLabel "《豹星的荣耀》第三十一章"@zh-cn ;
-	schema:name "《豹星的荣耀》第三十一章"@zh-cn ;
-	rdfs:label "《豹星的荣耀》第三十一章"@zh-hans ;
-	skos:prefLabel "《豹星的荣耀》第三十一章"@zh-hans ;
-	schema:name "《豹星的荣耀》第三十一章"@zh-hans ;
+	rdfs:label "《豹星的荣光》第三十一章"@zh-cn ;
+	skos:prefLabel "《豹星的荣光》第三十一章"@zh-cn ;
+	schema:name "《豹星的荣光》第三十一章"@zh-cn ;
+	rdfs:label "《豹星的荣光》第三十一章"@zh-hans ;
+	skos:prefLabel "《豹星的荣光》第三十一章"@zh-hans ;
+	schema:name "《豹星的荣光》第三十一章"@zh-hans ;
 	rdfs:label "《豹星的榮耀》第三十一章"@zh-tw ;
 	skos:prefLabel "《豹星的榮耀》第三十一章"@zh-tw ;
 	schema:name "《豹星的榮耀》第三十一章"@zh-tw ;
@@ -710720,22 +710700,22 @@ wd:Q4760 rdfs:label "Leopardstar's Honor, Chapter 31"@en ;
 	skos:prefLabel "《豹星的榮耀》第三十一章"@zh-hant ;
 	schema:name "《豹星的榮耀》第三十一章"@zh-hant ;
 	schema:description "Chapter 31 of Leopardstar's Honor"@en,
-		"《豹星的荣耀》的第三十一章"@zh-cn,
-		"《豹星的荣耀》的第三十一章"@zh-hans,
+		"《豹星的荣光》的第三十一章"@zh-cn,
+		"《豹星的荣光》的第三十一章"@zh-hans,
 		"《豹星的榮耀》的第三十一章"@zh-tw,
 		"《豹星的榮耀》的第三十一章"@zh-hant ;
 	skos:altLabel "SE14-31"@en,
 		"LS-31"@en,
 		"Leopardstar's Salvation-31"@en,
-		"豹星的荣耀 31"@zh-cn,
-		"豹星的荣耀 31"@zh-hans,
+		"豹星的荣光 31"@zh-cn,
+		"豹星的荣光 31"@zh-hans,
 		"豹星的榮耀 31"@zh-tw,
 		"豹星的榮耀 31"@zh-hant .
 
 data:Q4761 a schema:Dataset ;
 	schema:about wd:Q4761 ;
-	schema:version "80962"^^xsd:integer ;
-	schema:dateModified "2021-08-27T11:20:27Z"^^xsd:dateTime ;
+	schema:version "143837"^^xsd:integer ;
+	schema:dateModified "2026-12-06T11:30:39Z"^^xsd:dateTime ;
 	wikibase:statements "2"^^xsd:integer ;
 	wikibase:sitelinks "0"^^xsd:integer ;
 	wikibase:identifiers "0"^^xsd:integer .
@@ -710762,12 +710742,12 @@ wds:Q4761-3EA66AF1-CB83-4F44-90C7-D91611C4634A a wikibase:Statement,
 wd:Q4761 rdfs:label "Leopardstar's Honor, Chapter 32"@en ;
 	skos:prefLabel "Leopardstar's Honor, Chapter 32"@en ;
 	schema:name "Leopardstar's Honor, Chapter 32"@en ;
-	rdfs:label "《豹星的荣耀》第三十二章"@zh-cn ;
-	skos:prefLabel "《豹星的荣耀》第三十二章"@zh-cn ;
-	schema:name "《豹星的荣耀》第三十二章"@zh-cn ;
-	rdfs:label "《豹星的荣耀》第三十二章"@zh-hans ;
-	skos:prefLabel "《豹星的荣耀》第三十二章"@zh-hans ;
-	schema:name "《豹星的荣耀》第三十二章"@zh-hans ;
+	rdfs:label "《豹星的荣光》第三十二章"@zh-cn ;
+	skos:prefLabel "《豹星的荣光》第三十二章"@zh-cn ;
+	schema:name "《豹星的荣光》第三十二章"@zh-cn ;
+	rdfs:label "《豹星的荣光》第三十二章"@zh-hans ;
+	skos:prefLabel "《豹星的荣光》第三十二章"@zh-hans ;
+	schema:name "《豹星的荣光》第三十二章"@zh-hans ;
 	rdfs:label "《豹星的榮耀》第三十二章"@zh-tw ;
 	skos:prefLabel "《豹星的榮耀》第三十二章"@zh-tw ;
 	schema:name "《豹星的榮耀》第三十二章"@zh-tw ;
@@ -710775,22 +710755,22 @@ wd:Q4761 rdfs:label "Leopardstar's Honor, Chapter 32"@en ;
 	skos:prefLabel "《豹星的榮耀》第三十二章"@zh-hant ;
 	schema:name "《豹星的榮耀》第三十二章"@zh-hant ;
 	schema:description "Chapter 32 of Leopardstar's Honor"@en,
-		"《豹星的荣耀》的第三十二章"@zh-cn,
-		"《豹星的荣耀》的第三十二章"@zh-hans,
+		"《豹星的荣光》的第三十二章"@zh-cn,
+		"《豹星的荣光》的第三十二章"@zh-hans,
 		"《豹星的榮耀》的第三十二章"@zh-tw,
 		"《豹星的榮耀》的第三十二章"@zh-hant ;
 	skos:altLabel "SE14-32"@en,
 		"LS-32"@en,
 		"Leopardstar's Salvation-32"@en,
-		"豹星的荣耀 32"@zh-cn,
-		"豹星的荣耀 32"@zh-hans,
+		"豹星的荣光 32"@zh-cn,
+		"豹星的荣光 32"@zh-hans,
 		"豹星的榮耀 32"@zh-tw,
 		"豹星的榮耀 32"@zh-hant .
 
 data:Q4762 a schema:Dataset ;
 	schema:about wd:Q4762 ;
-	schema:version "80963"^^xsd:integer ;
-	schema:dateModified "2021-08-27T11:20:35Z"^^xsd:dateTime ;
+	schema:version "143838"^^xsd:integer ;
+	schema:dateModified "2026-12-06T11:30:45Z"^^xsd:dateTime ;
 	wikibase:statements "2"^^xsd:integer ;
 	wikibase:sitelinks "0"^^xsd:integer ;
 	wikibase:identifiers "0"^^xsd:integer .
@@ -710817,12 +710797,12 @@ wds:Q4762-3BCE7203-3899-4F75-97BA-F59BD32AAE44 a wikibase:Statement,
 wd:Q4762 rdfs:label "Leopardstar's Honor, Chapter 33"@en ;
 	skos:prefLabel "Leopardstar's Honor, Chapter 33"@en ;
 	schema:name "Leopardstar's Honor, Chapter 33"@en ;
-	rdfs:label "《豹星的荣耀》第三十三章"@zh-cn ;
-	skos:prefLabel "《豹星的荣耀》第三十三章"@zh-cn ;
-	schema:name "《豹星的荣耀》第三十三章"@zh-cn ;
-	rdfs:label "《豹星的荣耀》第三十三章"@zh-hans ;
-	skos:prefLabel "《豹星的荣耀》第三十三章"@zh-hans ;
-	schema:name "《豹星的荣耀》第三十三章"@zh-hans ;
+	rdfs:label "《豹星的荣光》第三十三章"@zh-cn ;
+	skos:prefLabel "《豹星的荣光》第三十三章"@zh-cn ;
+	schema:name "《豹星的荣光》第三十三章"@zh-cn ;
+	rdfs:label "《豹星的荣光》第三十三章"@zh-hans ;
+	skos:prefLabel "《豹星的荣光》第三十三章"@zh-hans ;
+	schema:name "《豹星的荣光》第三十三章"@zh-hans ;
 	rdfs:label "《豹星的榮耀》第三十三章"@zh-tw ;
 	skos:prefLabel "《豹星的榮耀》第三十三章"@zh-tw ;
 	schema:name "《豹星的榮耀》第三十三章"@zh-tw ;
@@ -710830,22 +710810,22 @@ wd:Q4762 rdfs:label "Leopardstar's Honor, Chapter 33"@en ;
 	skos:prefLabel "《豹星的榮耀》第三十三章"@zh-hant ;
 	schema:name "《豹星的榮耀》第三十三章"@zh-hant ;
 	schema:description "Chapter 33 of Leopardstar's Honor"@en,
-		"《豹星的荣耀》的第三十三章"@zh-cn,
-		"《豹星的荣耀》的第三十三章"@zh-hans,
+		"《豹星的荣光》的第三十三章"@zh-cn,
+		"《豹星的荣光》的第三十三章"@zh-hans,
 		"《豹星的榮耀》的第三十三章"@zh-tw,
 		"《豹星的榮耀》的第三十三章"@zh-hant ;
 	skos:altLabel "SE14-33"@en,
 		"LS-33"@en,
 		"Leopardstar's Salvation-33"@en,
-		"豹星的荣耀 33"@zh-cn,
-		"豹星的荣耀 33"@zh-hans,
+		"豹星的荣光 33"@zh-cn,
+		"豹星的荣光 33"@zh-hans,
 		"豹星的榮耀 33"@zh-tw,
 		"豹星的榮耀 33"@zh-hant .
 
 data:Q4763 a schema:Dataset ;
 	schema:about wd:Q4763 ;
-	schema:version "80964"^^xsd:integer ;
-	schema:dateModified "2021-08-27T11:20:41Z"^^xsd:dateTime ;
+	schema:version "143839"^^xsd:integer ;
+	schema:dateModified "2026-12-06T11:30:48Z"^^xsd:dateTime ;
 	wikibase:statements "2"^^xsd:integer ;
 	wikibase:sitelinks "0"^^xsd:integer ;
 	wikibase:identifiers "0"^^xsd:integer .
@@ -710872,12 +710852,12 @@ wds:Q4763-ACE65750-3A64-48F4-884A-28DDF09A1022 a wikibase:Statement,
 wd:Q4763 rdfs:label "Leopardstar's Honor, Chapter 34"@en ;
 	skos:prefLabel "Leopardstar's Honor, Chapter 34"@en ;
 	schema:name "Leopardstar's Honor, Chapter 34"@en ;
-	rdfs:label "《豹星的荣耀》第三十四章"@zh-cn ;
-	skos:prefLabel "《豹星的荣耀》第三十四章"@zh-cn ;
-	schema:name "《豹星的荣耀》第三十四章"@zh-cn ;
-	rdfs:label "《豹星的荣耀》第三十四章"@zh-hans ;
-	skos:prefLabel "《豹星的荣耀》第三十四章"@zh-hans ;
-	schema:name "《豹星的荣耀》第三十四章"@zh-hans ;
+	rdfs:label "《豹星的荣光》第三十四章"@zh-cn ;
+	skos:prefLabel "《豹星的荣光》第三十四章"@zh-cn ;
+	schema:name "《豹星的荣光》第三十四章"@zh-cn ;
+	rdfs:label "《豹星的荣光》第三十四章"@zh-hans ;
+	skos:prefLabel "《豹星的荣光》第三十四章"@zh-hans ;
+	schema:name "《豹星的荣光》第三十四章"@zh-hans ;
 	rdfs:label "《豹星的榮耀》第三十四章"@zh-tw ;
 	skos:prefLabel "《豹星的榮耀》第三十四章"@zh-tw ;
 	schema:name "《豹星的榮耀》第三十四章"@zh-tw ;
@@ -710885,22 +710865,22 @@ wd:Q4763 rdfs:label "Leopardstar's Honor, Chapter 34"@en ;
 	skos:prefLabel "《豹星的榮耀》第三十四章"@zh-hant ;
 	schema:name "《豹星的榮耀》第三十四章"@zh-hant ;
 	schema:description "Chapter 34 of Leopardstar's Honor"@en,
-		"《豹星的荣耀》的第三十四章"@zh-cn,
-		"《豹星的荣耀》的第三十四章"@zh-hans,
+		"《豹星的荣光》的第三十四章"@zh-cn,
+		"《豹星的荣光》的第三十四章"@zh-hans,
 		"《豹星的榮耀》的第三十四章"@zh-tw,
 		"《豹星的榮耀》的第三十四章"@zh-hant ;
 	skos:altLabel "SE14-34"@en,
 		"LS-34"@en,
 		"Leopardstar's Salvation-34"@en,
-		"豹星的荣耀 34"@zh-cn,
-		"豹星的荣耀 34"@zh-hans,
+		"豹星的荣光 34"@zh-cn,
+		"豹星的荣光 34"@zh-hans,
 		"豹星的榮耀 34"@zh-tw,
 		"豹星的榮耀 34"@zh-hant .
 
 data:Q4764 a schema:Dataset ;
 	schema:about wd:Q4764 ;
-	schema:version "80965"^^xsd:integer ;
-	schema:dateModified "2021-08-27T11:20:47Z"^^xsd:dateTime ;
+	schema:version "143840"^^xsd:integer ;
+	schema:dateModified "2026-12-06T11:30:50Z"^^xsd:dateTime ;
 	wikibase:statements "2"^^xsd:integer ;
 	wikibase:sitelinks "0"^^xsd:integer ;
 	wikibase:identifiers "0"^^xsd:integer .
@@ -710927,12 +710907,12 @@ wds:Q4764-C4D3D308-80E2-4811-B628-74FCE14AB407 a wikibase:Statement,
 wd:Q4764 rdfs:label "Leopardstar's Honor, Chapter 35"@en ;
 	skos:prefLabel "Leopardstar's Honor, Chapter 35"@en ;
 	schema:name "Leopardstar's Honor, Chapter 35"@en ;
-	rdfs:label "《豹星的荣耀》第三十五章"@zh-cn ;
-	skos:prefLabel "《豹星的荣耀》第三十五章"@zh-cn ;
-	schema:name "《豹星的荣耀》第三十五章"@zh-cn ;
-	rdfs:label "《豹星的荣耀》第三十五章"@zh-hans ;
-	skos:prefLabel "《豹星的荣耀》第三十五章"@zh-hans ;
-	schema:name "《豹星的荣耀》第三十五章"@zh-hans ;
+	rdfs:label "《豹星的荣光》第三十五章"@zh-cn ;
+	skos:prefLabel "《豹星的荣光》第三十五章"@zh-cn ;
+	schema:name "《豹星的荣光》第三十五章"@zh-cn ;
+	rdfs:label "《豹星的荣光》第三十五章"@zh-hans ;
+	skos:prefLabel "《豹星的荣光》第三十五章"@zh-hans ;
+	schema:name "《豹星的荣光》第三十五章"@zh-hans ;
 	rdfs:label "《豹星的榮耀》第三十五章"@zh-tw ;
 	skos:prefLabel "《豹星的榮耀》第三十五章"@zh-tw ;
 	schema:name "《豹星的榮耀》第三十五章"@zh-tw ;
@@ -710940,22 +710920,22 @@ wd:Q4764 rdfs:label "Leopardstar's Honor, Chapter 35"@en ;
 	skos:prefLabel "《豹星的榮耀》第三十五章"@zh-hant ;
 	schema:name "《豹星的榮耀》第三十五章"@zh-hant ;
 	schema:description "Chapter 35 of Leopardstar's Honor"@en,
-		"《豹星的荣耀》的第三十五章"@zh-cn,
-		"《豹星的荣耀》的第三十五章"@zh-hans,
+		"《豹星的荣光》的第三十五章"@zh-cn,
+		"《豹星的荣光》的第三十五章"@zh-hans,
 		"《豹星的榮耀》的第三十五章"@zh-tw,
 		"《豹星的榮耀》的第三十五章"@zh-hant ;
 	skos:altLabel "SE14-35"@en,
 		"LS-35"@en,
 		"Leopardstar's Salvation-35"@en,
-		"豹星的荣耀 35"@zh-cn,
-		"豹星的荣耀 35"@zh-hans,
+		"豹星的荣光 35"@zh-cn,
+		"豹星的荣光 35"@zh-hans,
 		"豹星的榮耀 35"@zh-tw,
 		"豹星的榮耀 35"@zh-hant .
 
 data:Q4765 a schema:Dataset ;
 	schema:about wd:Q4765 ;
-	schema:version "97195"^^xsd:integer ;
-	schema:dateModified "2022-03-29T14:51:45Z"^^xsd:dateTime ;
+	schema:version "143841"^^xsd:integer ;
+	schema:dateModified "2026-12-06T11:30:53Z"^^xsd:dateTime ;
 	wikibase:statements "2"^^xsd:integer ;
 	wikibase:sitelinks "0"^^xsd:integer ;
 	wikibase:identifiers "0"^^xsd:integer .
@@ -710982,12 +710962,12 @@ wds:Q4765-D32C6FC4-66C0-43F4-8C88-91C8CDDDBF39 a wikibase:Statement,
 wd:Q4765 rdfs:label "Leopardstar's Honor, Manga"@en ;
 	skos:prefLabel "Leopardstar's Honor, Manga"@en ;
 	schema:name "Leopardstar's Honor, Manga"@en ;
-	rdfs:label "《豹星的荣耀》漫画"@zh-cn ;
-	skos:prefLabel "《豹星的荣耀》漫画"@zh-cn ;
-	schema:name "《豹星的荣耀》漫画"@zh-cn ;
-	rdfs:label "《豹星的荣耀》漫画"@zh-hans ;
-	skos:prefLabel "《豹星的荣耀》漫画"@zh-hans ;
-	schema:name "《豹星的荣耀》漫画"@zh-hans ;
+	rdfs:label "《豹星的荣光》漫画"@zh-cn ;
+	skos:prefLabel "《豹星的荣光》漫画"@zh-cn ;
+	schema:name "《豹星的荣光》漫画"@zh-cn ;
+	rdfs:label "《豹星的荣光》漫画"@zh-hans ;
+	skos:prefLabel "《豹星的荣光》漫画"@zh-hans ;
+	schema:name "《豹星的荣光》漫画"@zh-hans ;
 	rdfs:label "《豹星的榮耀》漫畫"@zh-tw ;
 	skos:prefLabel "《豹星的榮耀》漫畫"@zh-tw ;
 	schema:name "《豹星的榮耀》漫畫"@zh-tw ;
@@ -710995,15 +710975,15 @@ wd:Q4765 rdfs:label "Leopardstar's Honor, Manga"@en ;
 	skos:prefLabel "《豹星的榮耀》漫畫"@zh-hant ;
 	schema:name "《豹星的榮耀》漫畫"@zh-hant ;
 	schema:description "a chapter of Leopardstar's Honor"@en,
-		"《豹星的荣耀》的一个章节"@zh-cn,
-		"《豹星的荣耀》的一个章节"@zh-hans,
+		"《豹星的荣光》的一个章节"@zh-cn,
+		"《豹星的荣光》的一个章节"@zh-hans,
 		"《豹星的榮耀》的一個章節"@zh-tw,
 		"《豹星的榮耀》的一個章節"@zh-hant ;
 	skos:altLabel "SE14-M"@en,
 		"LS-M"@en,
 		"Leopardstar's Salvation-M"@en,
-		"豹星的荣耀 M"@zh-cn,
-		"豹星的荣耀 M"@zh-hans,
+		"豹星的荣光 M"@zh-cn,
+		"豹星的荣光 M"@zh-hans,
 		"豹星的榮耀 M"@zh-tw,
 		"豹星的榮耀 M"@zh-hant .
 
