@@ -31,7 +31,7 @@ wikibase:Dump a schema:Dataset,
 		owl:Ontology ;
 	cc:license <http://creativecommons.org/publicdomain/zero/1.0/> ;
 	schema:softwareVersion "1.0.0" ;
-	schema:dateModified "2026-12-12T01:30:02Z"^^xsd:dateTime ;
+	schema:dateModified "2026-12-19T01:30:02Z"^^xsd:dateTime ;
 	owl:imports <http://wikiba.se/ontology-1.0.owl> .
 
 data:P2 a schema:Dataset ;
@@ -686331,8 +686331,8 @@ wd:Q4410 rdfs:label "雪山之巔峰"@zh-tw ;
 
 data:Q4411 a schema:Dataset ;
 	schema:about wd:Q4411 ;
-	schema:version "126077"^^xsd:integer ;
-	schema:dateModified "2024-04-01T13:20:15Z"^^xsd:dateTime ;
+	schema:version "143884"^^xsd:integer ;
+	schema:dateModified "2026-12-15T21:30:19Z"^^xsd:dateTime ;
 	wikibase:statements "47"^^xsd:integer ;
 	wikibase:sitelinks "7"^^xsd:integer ;
 	wikibase:identifiers "0"^^xsd:integer .
@@ -686345,11 +686345,11 @@ wd:Q4411 a wikibase:Item .
 	schema:isPartOf <https://warriors.fandom.com/> ;
 	schema:name "Winds of Change"@en .
 
-<https://wojownicy.fandom.com/pl/wiki/Wiatry_zmian> a schema:Article ;
+<https://wojownicy.fandom.com/pl/wiki/Wichry_zmian> a schema:Article ;
 	schema:about wd:Q4411 ;
 	schema:inLanguage "pl" ;
 	schema:isPartOf <https://wojownicy.fandom.com/> ;
-	schema:name "Wiatry zmian"@pl .
+	schema:name "Wichry zmian"@pl .
 
 <https://warriors-cats.fandom.com/ru/wiki/%D0%92%D0%B5%D1%82%D0%B5%D1%80_%D0%BF%D0%B5%D1%80%D0%B5%D0%BC%D0%B5%D0%BD> a schema:Article ;
 	schema:about wd:Q4411 ;
