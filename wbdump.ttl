@@ -31,7 +31,7 @@ wikibase:Dump a schema:Dataset,
 		owl:Ontology ;
 	cc:license <http://creativecommons.org/publicdomain/zero/1.0/> ;
 	schema:softwareVersion "1.0.0" ;
-	schema:dateModified "2026-12-19T01:30:02Z"^^xsd:dateTime ;
+	schema:dateModified "2026-12-26T01:30:02Z"^^xsd:dateTime ;
 	owl:imports <http://wikiba.se/ontology-1.0.owl> .
 
 data:P2 a schema:Dataset ;
@@ -400817,8 +400817,8 @@ wdv:305dbfb2311cd343c7193fa352c52115 a wikibase:QuantityValue ;
 
 data:Q2771 a schema:Dataset ;
 	schema:about wd:Q2771 ;
-	schema:version "130732"^^xsd:integer ;
-	schema:dateModified "2024-11-10T10:27:17Z"^^xsd:dateTime ;
+	schema:version "143886"^^xsd:integer ;
+	schema:dateModified "2026-12-21T21:30:15Z"^^xsd:dateTime ;
 	wikibase:statements "24"^^xsd:integer ;
 	wikibase:sitelinks "10"^^xsd:integer ;
 	wikibase:identifiers "0"^^xsd:integer .
@@ -400867,11 +400867,11 @@ wd:Q2771 a wikibase:Item .
 	schema:isPartOf <https://wojownicy.fandom.com/> ;
 	schema:name "Osmolone Futro"@pl .
 
-<https://gatosguerreros.fandom.com/es/wiki/Carb%C3%B3n_(Eadle)> a schema:Article ;
+<https://gatosguerreros.fandom.com/es/wiki/Carb%C3%B3n_(EAdlE)> a schema:Article ;
 	schema:about wd:Q2771 ;
 	schema:inLanguage "es" ;
 	schema:isPartOf <https://gatosguerreros.fandom.com/> ;
-	schema:name "Carbón (Eadle)"@es .
+	schema:name "Carbón (EAdlE)"@es .
 
 <https://warrior-cats.fandom.com/de/wiki/Fleckenpelz_(SchattenClan)> a schema:Article ;
 	schema:about wd:Q2771 ;
@@ -508745,8 +508745,8 @@ wd:Q3231 rdfs:label "黇鹿爪"@zh-cn ;
 
 data:Q3232 a schema:Dataset ;
 	schema:about wd:Q3232 ;
-	schema:version "127095"^^xsd:integer ;
-	schema:dateModified "2024-04-01T13:34:28Z"^^xsd:dateTime ;
+	schema:version "143887"^^xsd:integer ;
+	schema:dateModified "2026-12-24T21:30:22Z"^^xsd:dateTime ;
 	wikibase:statements "20"^^xsd:integer ;
 	wikibase:sitelinks "9"^^xsd:integer ;
 	wikibase:identifiers "0"^^xsd:integer .
@@ -508801,11 +508801,11 @@ wd:Q3232 a wikibase:Item .
 	schema:isPartOf <https://warriorcats.fandom.com/> ;
 	schema:name "Varenzang"@nl .
 
-<https://warriorscats.fandom.com/pt-br/wiki/Canto_de_Avenca> a schema:Article ;
+<https://warriorscats.fandom.com/pt-br/wiki/Canto_de_Samambaia> a schema:Article ;
 	schema:about wd:Q3232 ;
 	schema:inLanguage "pt-BR" ;
 	schema:isPartOf <https://warriorscats.fandom.com/> ;
-	schema:name "Canto de Avenca"@pt-BR .
+	schema:name "Canto de Samambaia"@pt-BR .
 
 wd:Q3232 wdt:P3 wd:Q622 ;
 	wdt:P78 wd:Q678 ;
@@ -518215,8 +518215,8 @@ wdref:830b700bad1173650b1b9891f002753986acc764 a wikibase:Reference ;
 
 data:Q3271 a schema:Dataset ;
 	schema:about wd:Q3271 ;
-	schema:version "127119"^^xsd:integer ;
-	schema:dateModified "2024-04-01T13:34:48Z"^^xsd:dateTime ;
+	schema:version "143885"^^xsd:integer ;
+	schema:dateModified "2026-12-19T21:30:21Z"^^xsd:dateTime ;
 	wikibase:statements "12"^^xsd:integer ;
 	wikibase:sitelinks "8"^^xsd:integer ;
 	wikibase:identifiers "0"^^xsd:integer .
@@ -518265,11 +518265,11 @@ wd:Q3271 a wikibase:Item .
 	schema:isPartOf <https://soturikissat.fandom.com/> ;
 	schema:name "Nuppupentu (MK)"@fi .
 
-<https://warriorscats.fandom.com/pt-br/wiki/P%C3%A9talazinha_(VSB)> a schema:Article ;
+<https://warriorscats.fandom.com/pt-br/wiki/Filhote_de_P%C3%A9tala_(VSB)> a schema:Article ;
 	schema:about wd:Q3271 ;
 	schema:inLanguage "pt-BR" ;
 	schema:isPartOf <https://warriorscats.fandom.com/> ;
-	schema:name "Pétalazinha (VSB)"@pt-BR .
+	schema:name "Filhote de Pétala (VSB)"@pt-BR .
 
 wd:Q3271 wdt:P3 wd:Q622 ;
 	wdt:P78 wd:Q679 ;
